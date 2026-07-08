@@ -1,0 +1,93 @@
+﻿{
+    "stage":  "1013V_VISUAL_SYSTEM_POLISH_LINE",
+    "phase":  "V2B_R97B_FULL_WIDTH_TOOLBAR_ICON_POLISH",
+    "current_visual_baseline":  "R97B",
+    "formal_apply":  "NOT_READY",
+    "source_v2a_modified":  false,
+    "source_r97b_modified":  false,
+    "generated_at":  "2026-07-09T02:43:20",
+    "root":  "D:\\Documents\\SmartEdu\\xiaobei-core\\outputs\\1013V_VISUAL_SYSTEM_POLISH_LINE\\V2B_R97B_FULL_WIDTH_TOOLBAR_ICON_POLISH",
+    "file_count":  16,
+    "files":  [
+                  {
+                      "path":  "r97b_v2a_polish_preview.source.html",
+                      "bytes":  1653402,
+                      "sha256":  "120F2808EE83C01E4146ECC035B22B6206792F33773588373166567ED74275CD"
+                  },
+                  {
+                      "path":  "r97b_v2b_full_width_polish_build_result.json",
+                      "bytes":  995,
+                      "sha256":  "708A23DC40336430F7BD7C875BE1353D4F4A773C99F394519458F74D53478A89"
+                  },
+                  {
+                      "path":  "r97b_v2b_full_width_polish_preview.html",
+                      "bytes":  1663883,
+                      "sha256":  "1CB1CD92916A53502844F013EDA01F5829D1CD92EB839C9877BF259D59E118CD"
+                  },
+                  {
+                      "path":  "README.md",
+                      "bytes":  2756,
+                      "sha256":  "B1B9C328DAC0DD7B7B50B2B1A093287FBDF97354F74FD19637842BCB0DAD02CE"
+                  },
+                  {
+                      "path":  "screenshot_manifest.json",
+                      "bytes":  114741,
+                      "sha256":  "842499D4D3BD2D1CC193D65BB287FDF39F363392C41EF1532F52239492861981"
+                  },
+                  {
+                      "path":  "screenshots\\after_v2b_1366.png",
+                      "bytes":  419566,
+                      "sha256":  "1264455AA1DC5D6B74C2FBCE412BE2FC0BF5CF74CB2B6F35BC63CEA65EED7D2C"
+                  },
+                  {
+                      "path":  "screenshots\\after_v2b_1600.png",
+                      "bytes":  661835,
+                      "sha256":  "1B09716F9352CBA1E391F222734566978940C2961429DABF3802C7E6F783C76F"
+                  },
+                  {
+                      "path":  "screenshots\\after_v2b_1920.png",
+                      "bytes":  741973,
+                      "sha256":  "6BB7DED35C125CBCCCBC18BC1EDA9C686A4846B7376234F700EBB5013232A9B9"
+                  },
+                  {
+                      "path":  "screenshots\\after_v2b_2560.png",
+                      "bytes":  1072269,
+                      "sha256":  "EA53A6C3C945B20595A6D902860394FCD9376D533D14BCA9ED5AEA68466E17C1"
+                  },
+                  {
+                      "path":  "screenshots\\before_v2_2560.png",
+                      "bytes":  1737300,
+                      "sha256":  "515E236BFCFDFBE2E737A147B7332DCC389E227EB69D807C12F44DAE9B4A493B"
+                  },
+                  {
+                      "path":  "tools\\build_r97b_v2b_full_width_preview.cjs",
+                      "bytes":  12512,
+                      "sha256":  "8A9958DB3C711EB7D19EAAAC1C256CFC1C55B7E6CF0BCC342B3396FFCF3A7507"
+                  },
+                  {
+                      "path":  "tools\\capture_r97b_v2b_visual_smoke.cjs",
+                      "bytes":  26738,
+                      "sha256":  "0CDBD81D404FECE1A65F7459517A596D279594B9CC29E829261CBA72976C4A45"
+                  },
+                  {
+                      "path":  "v2b_full_width_toolbar_icon_change_log.md",
+                      "bytes":  1138,
+                      "sha256":  "FCD64408CC1FB29B68E0C95FA8CE2FC1250E196B2CF93574B810CEB053E394BF"
+                  },
+                  {
+                      "path":  "validator\\validate_1013V_V2B_r97b_full_width_toolbar_icon.py",
+                      "bytes":  11066,
+                      "sha256":  "5DA65429697F1540297613827DD13E1F6422227B17ED850CA0A9AA06CAB26AFC"
+                  },
+                  {
+                      "path":  "validator_result.json",
+                      "bytes":  296,
+                      "sha256":  "BA2902BC6D4FC17333736698CCA25C952ED971C4C4530AAA7163598067DCF310"
+                  },
+                  {
+                      "path":  "visual_smoke_result.json",
+                      "bytes":  428,
+                      "sha256":  "359B1EE6A2F5CA7C96415F3E388A9825C2DB00B0F8D3982E2DD9778A54C28C9A"
+                  }
+              ]
+}

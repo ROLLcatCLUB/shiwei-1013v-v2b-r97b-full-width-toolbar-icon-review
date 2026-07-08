@@ -1,0 +1,2687 @@
+{
+  "stage": "1013V_VISUAL_SYSTEM_POLISH_LINE",
+  "phase": "V2B_R97B_FULL_WIDTH_TOOLBAR_ICON_POLISH",
+  "current_visual_baseline": "R97B",
+  "v1_conclusion": "PASS_WITH_NOTES",
+  "formal_apply": "NOT_READY",
+  "source_v2a_modified": false,
+  "source_r97b_modified": false,
+  "started_at": "2026-07-08T18:33:53.458Z",
+  "cases": [
+    {
+      "id": "before_v2_2560",
+      "label": "Before: V2 R97B derived page at 2K",
+      "source_path": "outputs/1013V_VISUAL_SYSTEM_POLISH_LINE/V2_R97B_COMPONENT_WEIGHT_AND_TEACHER_READABILITY_POLISH/r97b_v2_polish_preview.html",
+      "screenshot": "screenshots/before_v2_2560.png",
+      "viewport": {
+        "width": 2560,
+        "height": 1440,
+        "deviceScaleFactor": 1
+      },
+      "after_v2a": false,
+      "url": "http://127.0.0.1:56492/outputs/1013V_VISUAL_SYSTEM_POLISH_LINE/V2_R97B_COMPONENT_WEIGHT_AND_TEACHER_READABILITY_POLISH/r97b_v2_polish_preview.html",
+      "screenshot_bytes": 1737300,
+      "screenshot_dimensions": {
+        "width": 2560,
+        "height": 1440
+      },
+      "dom_metrics": {
+        "viewport": {
+          "width": 2560,
+          "height": 1440,
+          "devicePixelRatio": 1
+        },
+        "title": "师维 · 备课室 | R104E P6 展开区密度修复",
+        "stage": "1013R_R21",
+        "current_shell": "R97B",
+        "r220b_shell_binding": "true",
+        "derived_v1_polish": true,
+        "derived_v2_polish": true,
+        "v2_derived_preview": true,
+        "derived_v2a_polish": false,
+        "v2a_derived_preview": false,
+        "derived_v2b_polish": false,
+        "v2b_derived_preview": false,
+        "has_ownership_map": true,
+        "has_resolve_shell_layer": true,
+        "has_resolve_render_slot": true,
+        "shell_layers": {
+          "app_shell": {
+            "found": true,
+            "tag": "HEADER",
+            "id": "",
+            "className": "topbar",
+            "rect": {
+              "x": 0,
+              "y": 0,
+              "width": 2560,
+              "height": 67,
+              "right": 2560,
+              "bottom": 67
+            }
+          },
+          "workspace_shell": {
+            "found": true,
+            "tag": "SECTION",
+            "id": "",
+            "className": "context-bar",
+            "rect": {
+              "x": 0,
+              "y": 67,
+              "width": 2560,
+              "height": 65,
+              "right": 2560,
+              "bottom": 132
+            }
+          },
+          "render_surface": {
+            "found": true,
+            "tag": "SECTION",
+            "id": "",
+            "className": "prep-render-canvas",
+            "rect": {
+              "x": 0,
+              "y": 132,
+              "width": 2560,
+              "height": 1236,
+              "right": 2560,
+              "bottom": 1368
+            }
+          },
+          "lesson_content_renderer": {
+            "found": true,
+            "tag": "SECTION",
+            "id": "",
+            "className": "nb-workspace",
+            "rect": {
+              "x": 501,
+              "y": 245,
+              "width": 720,
+              "height": 1118,
+              "right": 1221,
+              "bottom": 1363
+            }
+          },
+          "right_rail": {
+            "found": true,
+            "tag": "DIV",
+            "id": "",
+            "className": "courseware-rail is-light-preview",
+            "rect": {
+              "x": 1904,
+              "y": 252,
+              "width": 330,
+              "height": 530,
+              "right": 2234,
+              "bottom": 782
+            }
+          },
+          "bottom_xiaojiao": {
+            "found": true,
+            "tag": "SECTION",
+            "id": "",
+            "className": "xiaobei-chat-entry",
+            "rect": {
+              "x": 0,
+              "y": 1352,
+              "width": 2560,
+              "height": 88,
+              "right": 2560,
+              "bottom": 1440
+            }
+          }
+        },
+        "render_slots": {
+          "app_topbar": {
+            "found": true,
+            "tag": "HEADER",
+            "id": "",
+            "className": "topbar",
+            "rect": {
+              "x": 0,
+              "y": 0,
+              "width": 2560,
+              "height": 67,
+              "right": 2560,
+              "bottom": 67
+            },
+            "text": "✦\n师维\n| 教师AI工作台\n大厅\n教室\n备课室\n课堂观察\n作品馆\n知识馆\n档案室\n通知\n2\n教师账号"
+          },
+          "render_stage": {
+            "found": true,
+            "tag": "DIV",
+            "id": "canvasStage",
+            "className": "canvas-stage",
+            "rect": {
+              "x": 0,
+              "y": 199,
+              "width": 2560,
+              "height": 1169,
+              "right": 2560,
+              "bottom": 1368
+            },
+            "text": "三年级美术 · 2025学年第二学期\n来源：正式课表 + 2025学年第二学期三年级美术教学工作计划\n8节\n正式课位\n1-2\n当前课例\n4项\n待确认\n0次\n写回\n学期工作\n计划\n学期规划\n排课\n班级进度与排课\n周历\n周课表\n第一单元 记录生活\n大单元\n1-1\n画中的生活\n1-2\n流淌的情感\n第二单元 多彩的世界\n大单元\n2-1\n色彩的渐变\n2-2\n渐变的节奏\n2-3\n多彩的生活\n第三单元 辽阔的海洋\n大单元\n3-1\n奇异的海洋生物\n3-"
+          },
+          "active_render_layer": {
+            "found": true,
+            "tag": "DIV",
+            "id": "renderLayer",
+            "className": "render-layer",
+            "rect": {
+              "x": 18,
+              "y": 217,
+              "width": 2509,
+              "height": 1146,
+              "right": 2527,
+              "bottom": 1363
+            },
+            "text": "三年级美术 · 2025学年第二学期\n来源：正式课表 + 2025学年第二学期三年级美术教学工作计划\n8节\n正式课位\n1-2\n当前课例\n4项\n待确认\n0次\n写回\n学期工作\n计划\n学期规划\n排课\n班级进度与排课\n周历\n周课表\n第一单元 记录生活\n大单元\n1-1\n画中的生活\n1-2\n流淌的情感\n第二单元 多彩的世界\n大单元\n2-1\n色彩的渐变\n2-2\n渐变的节奏\n2-3\n多彩的生活\n第三单元 辽阔的海洋\n大单元\n3-1\n奇异的海洋生物\n3-"
+          },
+          "left_unit_tree": {
+            "found": true,
+            "tag": "ASIDE",
+            "id": "",
+            "className": "nb-panel",
+            "rect": {
+              "x": 42,
+              "y": 245,
+              "width": 435,
+              "height": 1118,
+              "right": 477,
+              "bottom": 1363
+            },
+            "text": "三年级美术 · 2025学年第二学期\n来源：正式课表 + 2025学年第二学期三年级美术教学工作计划\n8节\n正式课位\n1-2\n当前课例\n4项\n待确认\n0次\n写回\n学期工作\n计划\n学期规划\n排课\n班级进度与排课\n周历\n周课表\n第一单元 记录生活\n大单元\n1-1\n画中的生活\n1-2\n流淌的情感\n第二单元 多彩的世界\n大单元\n2-1\n色彩的渐变\n2-2\n渐变的节奏\n2-3\n多彩的生活\n第三单元 辽阔的海洋\n大单元\n3-1\n奇异的海洋生物\n3-"
+          },
+          "lesson_body": {
+            "found": true,
+            "tag": "SECTION",
+            "id": "",
+            "className": "nb-workspace",
+            "rect": {
+              "x": 501,
+              "y": 245,
+              "width": 720,
+              "height": 1118,
+              "right": 1221,
+              "bottom": 1363
+            },
+            "text": "第二单元 多彩的世界\n2-1《色彩的渐变》\n进入编辑\n更多\n待教师确认\n需补充 4 项材料\n可生成 4 类课堂材料\n确认后再同步\n查看状态\n预览中\n已知材料 5\n需补充 4 项材料\n可生成 4 类课堂材料\n确认后再同步\n依据与材料\n查看\n编辑\n一、本课依据\n进入编辑\n本课对应三年级第二单元《多彩的世界》第1课《色彩的渐变》，教材页码为第6页。\n教材呈现自然中的色彩渐变、色彩明度与纯度变化、渐变排列游戏和学生作品。\n本地旧 AI 教学资料"
+          },
+          "teaching_process": {
+            "found": true,
+            "tag": "SECTION",
+            "id": "nb-section-teaching-process",
+            "className": "nb-doc-section nb-process-section",
+            "rect": {
+              "x": 551,
+              "y": 1697,
+              "width": 619,
+              "height": 3023,
+              "right": 1170,
+              "bottom": 4719
+            },
+            "text": "六、教学过程\n重点关注课堂如何推进\n观察比较型 · 约5分钟 原模板 · 已在原模板中\n1. 看见渐变\n进入编辑\n\n引导学生观察生活和教材图中的色彩连续变化，初步建立渐变感知。\n\n师\n教师组织\n静看图片，先找颜色从哪里变到哪里\n用手指出方向，再用一句话说出来\n用“慢慢变”引出本课的渐变\n生\n学生学习\n\n能指出颜色变化方向，并用“从___到___”说一句。\n\n话\n关键话术\n\n先别急着说颜色名字，看看颜色是从哪里慢慢变到哪里的。\n\n助\n小教"
+          },
+          "right_rail": {
+            "found": true,
+            "tag": "DIV",
+            "id": "",
+            "className": "courseware-rail is-light-preview",
+            "rect": {
+              "x": 1904,
+              "y": 252,
+              "width": 330,
+              "height": 530,
+              "right": 2234,
+              "bottom": 782
+            },
+            "text": "下游影响预览\n轻预览\n课件制作\nP6 课堂联动\n待教师确认\n1. 看见渐变 · S01 / S02\n\n屏幕：静看图片，找到颜色慢慢变；从哪里到哪里，说一句\n\n材料：任务1 找一找：颜色从哪里变到哪里｜评价：看见变化\n\n小教：先让学生指出起点和终点，不急着讲术语。\n\n查看其余 4 个环节\n教师下一步\n预览动作\n继续打磨教学过程\n预览课堂材料\n准备导出预览文件\n暂不采用\n本页四个教师动作均为 仅预览演示：不保存、不导出、不自动保存、不进入正"
+          },
+          "bottom_xiaojiao": {
+            "found": true,
+            "tag": "SECTION",
+            "id": "",
+            "className": "xiaobei-chat-entry",
+            "rect": {
+              "x": 0,
+              "y": 1352,
+              "width": 2560,
+              "height": 88,
+              "right": 2560,
+              "bottom": 1440
+            },
+            "text": "小\n上传资料\n语音输入\n发送"
+          }
+        },
+        "v2_components": {
+          "tool_rail_grouped": true,
+          "tool_groups": [
+            {
+              "tier": "primary",
+              "label": "常用",
+              "buttons": [
+                {
+                  "tool": "textbook",
+                  "label": "教材解析"
+                },
+                {
+                  "tool": "edit",
+                  "label": "进入编辑"
+                },
+                {
+                  "tool": "xiaojiao",
+                  "label": "小教推进"
+                }
+              ]
+            },
+            {
+              "tier": "secondary",
+              "label": "设计工具",
+              "buttons": [
+                {
+                  "tool": "unit",
+                  "label": "单元重组"
+                },
+                {
+                  "tool": "split",
+                  "label": "拆课"
+                },
+                {
+                  "tool": "weekly",
+                  "label": "周课表"
+                },
+                {
+                  "tool": "flow",
+                  "label": "课堂流程"
+                },
+                {
+                  "tool": "worksheet",
+                  "label": "学习单"
+                },
+                {
+                  "tool": "reschedule",
+                  "label": "重排工具"
+                }
+              ]
+            },
+            {
+              "tier": "more",
+              "label": "更多",
+              "buttons": [
+                {
+                  "tool": "search",
+                  "label": "知识库检索"
+                },
+                {
+                  "tool": "xiaomei",
+                  "label": "交给小美"
+                },
+                {
+                  "tool": "xiaoping",
+                  "label": "调用小评"
+                },
+                {
+                  "tool": "xiaoguan",
+                  "label": "调用小管"
+                }
+              ]
+            }
+          ],
+          "tool_group_tiers": [
+            "primary",
+            "secondary",
+            "more"
+          ],
+          "tool_button_count": 13,
+          "header_chips": [
+            "待教师确认",
+            "需补充 4 项材料",
+            "可生成 4 类课堂材料",
+            "确认后再同步"
+          ],
+          "required_copy_visible": [
+            "需补充 4 项材料",
+            "可生成 4 类课堂材料",
+            "确认后再同步"
+          ],
+          "replaced_copy_visible": [],
+          "right_rail_title": "下游影响预览",
+          "right_rail_summary_present": true,
+          "right_rail_more_present": true,
+          "right_rail_more_open": false,
+          "current_impact_count": 1,
+          "folded_impact_count": 7,
+          "legacy_rail_more_present": true,
+          "legacy_rail_more_open": false,
+          "legacy_current_impact_count": 1,
+          "legacy_folded_impact_count": 4,
+          "legacy_visible_impact_count": 1,
+          "current_lesson_markers": 1,
+          "xiaojiao_placeholder": "告诉小教：要补材料、改这一段，还是继续生成课堂联动？",
+          "xiaojiao_space_aware": true
+        },
+        "layout": {
+          "tool_rail": {
+            "x": 62,
+            "y": 141,
+            "width": 2480,
+            "height": 48,
+            "right": 2542,
+            "bottom": 189
+          },
+          "right_rail": {
+            "x": 1904,
+            "y": 252,
+            "width": 330,
+            "height": 530,
+            "right": 2234,
+            "bottom": 782
+          },
+          "bottom_xiaojiao": {
+            "x": 0,
+            "y": 1352,
+            "width": 2560,
+            "height": 88,
+            "right": 2560,
+            "bottom": 1440
+          },
+          "lesson_header": {
+            "x": 551,
+            "y": 280,
+            "width": 619,
+            "height": 63,
+            "right": 1170,
+            "bottom": 343
+          },
+          "hero_actions": {
+            "x": 1076,
+            "y": 280,
+            "width": 94,
+            "height": 34,
+            "right": 1170,
+            "bottom": 314
+          },
+          "scene": {
+            "x": 18,
+            "y": 217,
+            "width": 2509,
+            "height": 1146,
+            "right": 2527,
+            "bottom": 1363
+          },
+          "binder": {
+            "x": 28,
+            "y": 231,
+            "width": 1847,
+            "height": 1114,
+            "right": 1875,
+            "bottom": 1345
+          },
+          "left_panel": {
+            "x": 42,
+            "y": 245,
+            "width": 435,
+            "height": 1118,
+            "right": 477,
+            "bottom": 1363
+          },
+          "gutter": {
+            "x": 477,
+            "y": 245,
+            "width": 24,
+            "height": 1118,
+            "right": 501,
+            "bottom": 1363
+          },
+          "lesson_workspace": {
+            "x": 501,
+            "y": 245,
+            "width": 720,
+            "height": 1118,
+            "right": 1221,
+            "bottom": 1363
+          },
+          "internal_green_remainder_px": 668,
+          "workspace_width_ratio": 0.281,
+          "right_rail_width_ratio": 0.129,
+          "tool_rail_overflows_x": false,
+          "right_rail_overflows_x": false,
+          "bottom_xiaojiao_overlaps_lesson_header": false,
+          "bottom_xiaojiao_overlaps_hero_actions": false
+        },
+        "v2a_interactions": {
+          "gutter_resizable": false,
+          "gutter_role": "",
+          "gutter_tabindex": "",
+          "gutter_aria_label": "",
+          "panel_opacity_rest": "0.76",
+          "panel_filter_rest": "saturate(0.82)",
+          "panel_opacity_focus": "0.76",
+          "panel_filter_focus": "saturate(0.82)",
+          "panel_width_before_key": 435,
+          "panel_width_after_key": 435,
+          "keyboard_resize_changed": false
+        },
+        "v2b_toolbar": {
+          "primary_buttons": [
+            {
+              "tool": "textbook",
+              "text": "",
+              "button_rect": {
+                "x": 108,
+                "y": 146,
+                "width": 104,
+                "height": 38,
+                "right": 212,
+                "bottom": 184
+              },
+              "label_rect": null,
+              "label_nowrap": false,
+              "has_svg_icon": false
+            },
+            {
+              "tool": "edit",
+              "text": "进入编辑",
+              "button_rect": {
+                "x": 217,
+                "y": 146,
+                "width": 104,
+                "height": 38,
+                "right": 321,
+                "bottom": 184
+              },
+              "label_rect": {
+                "x": 241,
+                "y": 172,
+                "width": 56,
+                "height": 19,
+                "right": 297,
+                "bottom": 191
+              },
+              "label_nowrap": false,
+              "has_svg_icon": false
+            },
+            {
+              "tool": "xiaojiao",
+              "text": "小教推进",
+              "button_rect": {
+                "x": 326,
+                "y": 146,
+                "width": 104,
+                "height": 38,
+                "right": 430,
+                "bottom": 184
+              },
+              "label_rect": {
+                "x": 350,
+                "y": 172,
+                "width": 56,
+                "height": 19,
+                "right": 406,
+                "bottom": 191
+              },
+              "label_nowrap": false,
+              "has_svg_icon": false
+            }
+          ],
+          "primary_button_count": 3,
+          "primary_all_single_line": false,
+          "primary_all_svg_icons": false,
+          "full_width_scene": true,
+          "binder_starts_left": true,
+          "rail_reaches_right": false
+        },
+        "forbidden_visible_terms": [],
+        "body_text_length": 3386,
+        "body_text_sample": "✦\n师维\n| 教师AI工作台\n大厅\n教室\n备课室\n课堂观察\n作品馆\n知识馆\n档案室\n通知\n2\n教师账号\n2025学年第二学期\n苏少版美术\n三年级\n16周\n备课室\n· 备课本\n周课表\n备课本\n班级排课\n学期规划\nAI\n常用\n教材解析\n✎\n进入编辑\n常用\n→\n小教推进\n常用\n设计工具\n单元重组\n拆课\n周课表\n课堂流程\n学习单\n重排工具\n更多\n知识库检索\n交给小美\n调用小评\n调用小管\n三年级美术 · 2025学年第二学期\n来源：正式课表 + 2025学年第二学期三年级美术教学工作计划\n8节\n正式课位\n1-2\n当前课例\n4项\n待确认\n0次\n写回\n学期工作\n计划\n学期规划\n排课\n班级进度与排课\n周历\n周课表\n第一单元 记录生活\n大单元\n1-1\n画中的生活\n1-2\n流淌的情感\n第二单元 多彩的世界\n大单元\n2-1\n色彩的渐变\n2-2\n渐变的节奏\n2-3\n多彩的生活\n第三单元 辽阔的海洋\n大单元\n3-1\n奇异的海洋生物\n3-2\n跳动的蓝色心脏\n3-3\n守护生命的摇篮\n第四单元 红领巾告诉我\n大单元\n4-1\n种下红色种子\n4-2\n传承红色精神\n专题 青绿中国色\n大单元\nT-1\n青绿中国色\n第五单元 足下生辉\n大单元\n5-1\n走过四季\n5-2\n魅力鞋汇\n5-3\n时空“履”行\n第六单元 装点生活\n大单元\n6-1\n纹样有特点\n6-2\n纹样的魅力\n第七单元 虎虎生威\n大单元\n7-1\n虎虎虎\n7-2\n巧手做老虎\n第八单元 成长日记\n大单元\n8-1\n蓬勃的生命\n8-2\n奔跑的少年\n8-3\n未来的我们\n迁移拓展\n大单元\nX-1\n迁移拓展\n第二单元 多彩的世界\n2-1《色彩的渐变》\n进入编辑\n更多\n待教师确认\n需补充 4 项材料\n可生成 4 类课堂材料\n确认后再同步\n查看状态\n预览中\n已知材料 5\n需补充 4 项材料\n可生成 4 类课堂材料\n确认后再同步\n依据与材料\n查看\n编辑\n一、本课依据\n进入编辑\n本课对应三年级第二单元《多彩的世界》第1课《色彩的渐变》，教材页码为第6页。\n教材呈现自然中的色彩渐变、色彩明度与纯度变化、渐变排列游戏和学生作品。\n本地旧 AI 教学资料只能作为渐变技法参考，不能作为教材标准或字段标准。\n教材依据\n已定位\n二、学情分析\n进入编辑\n三年级学生能直观看到颜色深浅、浓淡和鲜灰差异，但容易把渐变理解为把几种颜色并排涂上去。\n他们需要通过色卡排列、颜料试色或纸条排序，把颜色慢慢变化的规律变成可操作步骤。\n本版学情是备课预设，后续应接入课堂记录和教师确认修正。\n待确认\n三、教学目标\n进入编辑\n观察自然和作品中的色彩渐变，知道明度、纯度会影响渐变效果。\n能用调色、拼摆或绘画方式表现有秩序的色彩渐变。\n感受色彩渐变带来的节奏、层次和视觉美感。\n待确认\n四、教学重难点\n进入编辑\n重点：发现色彩由深到浅、由鲜到灰、由一种颜色逐步过渡到另一种颜色的变化。\n难点：让渐变有规律、有层次，不变成随意涂色或简单排色。\n待确认\n五、教学准备\n进入编辑\n教师准备教材页图、渐变色阶示例、试色纸和可视化调色步骤。\n学生准备水彩笔、油画棒或水粉材料，保留试色过程作为证据。\n待确认\n六、教学过程\n重点关注课堂如何推进\n观察比较型 · 约5分钟 原模板 · 已在原模板中\n1. 看见渐变\n进入编辑\n\n引导学生观察生活和教材图中的色彩连续变化，初步建立渐变感知。\n\n师\n教师组织\n静看图片，先找颜色从哪里变到哪里\n用手指出方向，再用一句话说出来\n用“慢慢变”引出本课的渐变\n生\n学生学习\n\n能指出颜色变化方向，并用“从___到___”说一句。\n\n话\n关键话术\n\n先别急着说颜色名字，看看颜色是从哪里慢慢变到哪里的。\n\n助\n小教提醒\n\n先让学生指出起点和终点，不急着讲术语。\n\n大屏 S01 / S02\n学习单 任务1 找一找：颜色从哪里变到哪里\n观察 看见变化\n小教上下文已挂住\n展开本环节 mi"
+      },
+      "pass": true
+    },
+    {
+      "id": "after_v2b_1366",
+      "label": "After: V2B R97B full-width toolbar/icon polish at 1366",
+      "source_path": "outputs/1013V_VISUAL_SYSTEM_POLISH_LINE/V2B_R97B_FULL_WIDTH_TOOLBAR_ICON_POLISH/r97b_v2b_full_width_polish_preview.html",
+      "screenshot": "screenshots/after_v2b_1366.png",
+      "viewport": {
+        "width": 1366,
+        "height": 768,
+        "deviceScaleFactor": 1
+      },
+      "after_v2a": true,
+      "url": "http://127.0.0.1:56492/outputs/1013V_VISUAL_SYSTEM_POLISH_LINE/V2B_R97B_FULL_WIDTH_TOOLBAR_ICON_POLISH/r97b_v2b_full_width_polish_preview.html",
+      "screenshot_bytes": 419566,
+      "screenshot_dimensions": {
+        "width": 1366,
+        "height": 768
+      },
+      "dom_metrics": {
+        "viewport": {
+          "width": 1366,
+          "height": 768,
+          "devicePixelRatio": 1
+        },
+        "title": "师维 · 备课室 | R104E P6 展开区密度修复",
+        "stage": "1013R_R21",
+        "current_shell": "R97B",
+        "r220b_shell_binding": "true",
+        "derived_v1_polish": true,
+        "derived_v2_polish": true,
+        "v2_derived_preview": true,
+        "derived_v2a_polish": true,
+        "v2a_derived_preview": true,
+        "derived_v2b_polish": true,
+        "v2b_derived_preview": true,
+        "has_ownership_map": true,
+        "has_resolve_shell_layer": true,
+        "has_resolve_render_slot": true,
+        "shell_layers": {
+          "app_shell": {
+            "found": true,
+            "tag": "HEADER",
+            "id": "",
+            "className": "topbar",
+            "rect": {
+              "x": 0,
+              "y": 0,
+              "width": 1366,
+              "height": 67,
+              "right": 1366,
+              "bottom": 67
+            }
+          },
+          "workspace_shell": {
+            "found": true,
+            "tag": "SECTION",
+            "id": "",
+            "className": "context-bar",
+            "rect": {
+              "x": 0,
+              "y": 67,
+              "width": 1366,
+              "height": 65,
+              "right": 1366,
+              "bottom": 132
+            }
+          },
+          "render_surface": {
+            "found": true,
+            "tag": "SECTION",
+            "id": "",
+            "className": "prep-render-canvas",
+            "rect": {
+              "x": 0,
+              "y": 132,
+              "width": 1366,
+              "height": 564,
+              "right": 1366,
+              "bottom": 696
+            }
+          },
+          "lesson_content_renderer": {
+            "found": true,
+            "tag": "SECTION",
+            "id": "",
+            "className": "nb-workspace",
+            "rect": {
+              "x": 326,
+              "y": 227,
+              "width": 635,
+              "height": 446,
+              "right": 961,
+              "bottom": 673
+            }
+          },
+          "right_rail": {
+            "found": true,
+            "tag": "DIV",
+            "id": "",
+            "className": "courseware-rail is-light-preview",
+            "rect": {
+              "x": 1012,
+              "y": 248,
+              "width": 286,
+              "height": 548,
+              "right": 1298,
+              "bottom": 796
+            }
+          },
+          "bottom_xiaojiao": {
+            "found": true,
+            "tag": "SECTION",
+            "id": "",
+            "className": "xiaobei-chat-entry",
+            "rect": {
+              "x": 0,
+              "y": 680,
+              "width": 1366,
+              "height": 88,
+              "right": 1366,
+              "bottom": 768
+            }
+          }
+        },
+        "render_slots": {
+          "app_topbar": {
+            "found": true,
+            "tag": "HEADER",
+            "id": "",
+            "className": "topbar",
+            "rect": {
+              "x": 0,
+              "y": 0,
+              "width": 1366,
+              "height": 67,
+              "right": 1366,
+              "bottom": 67
+            },
+            "text": "✦\n师维\n| 教师AI工作台\n大厅\n教室\n备课室\n课堂观察\n作品馆\n知识馆\n档案室\n通知\n2\n教师账号"
+          },
+          "render_stage": {
+            "found": true,
+            "tag": "DIV",
+            "id": "canvasStage",
+            "className": "canvas-stage",
+            "rect": {
+              "x": 0,
+              "y": 195,
+              "width": 1366,
+              "height": 501,
+              "right": 1366,
+              "bottom": 696
+            },
+            "text": "三年级美术 · 2025学年第二学期\n来源：正式课表 + 2025学年第二学期三年级美术教学工作计划\n8节\n正式课位\n1-2\n当前课例\n4项\n待确认\n0次\n写回\n学期工作\n计划\n学期规划\n排课\n班级进度与排课\n周历\n周课表\n第一单元 记录生活\n大单元\n1-1\n画中的生活\n1-2\n流淌的情感\n第二单元 多彩的世界\n大单元\n2-1\n色彩的渐变\n2-2\n渐变的节奏\n2-3\n多彩的生活\n第三单元 辽阔的海洋\n大单元\n3-1\n奇异的海洋生物\n3-"
+          },
+          "active_render_layer": {
+            "found": true,
+            "tag": "DIV",
+            "id": "renderLayer",
+            "className": "render-layer",
+            "rect": {
+              "x": 18,
+              "y": 213,
+              "width": 1315,
+              "height": 474,
+              "right": 1333,
+              "bottom": 687
+            },
+            "text": "三年级美术 · 2025学年第二学期\n来源：正式课表 + 2025学年第二学期三年级美术教学工作计划\n8节\n正式课位\n1-2\n当前课例\n4项\n待确认\n0次\n写回\n学期工作\n计划\n学期规划\n排课\n班级进度与排课\n周历\n周课表\n第一单元 记录生活\n大单元\n1-1\n画中的生活\n1-2\n流淌的情感\n第二单元 多彩的世界\n大单元\n2-1\n色彩的渐变\n2-2\n渐变的节奏\n2-3\n多彩的生活\n第三单元 辽阔的海洋\n大单元\n3-1\n奇异的海洋生物\n3-"
+          },
+          "left_unit_tree": {
+            "found": true,
+            "tag": "ASIDE",
+            "id": "",
+            "className": "nb-panel",
+            "rect": {
+              "x": 42,
+              "y": 227,
+              "width": 260,
+              "height": 446,
+              "right": 302,
+              "bottom": 673
+            },
+            "text": "三年级美术 · 2025学年第二学期\n来源：正式课表 + 2025学年第二学期三年级美术教学工作计划\n8节\n正式课位\n1-2\n当前课例\n4项\n待确认\n0次\n写回\n学期工作\n计划\n学期规划\n排课\n班级进度与排课\n周历\n周课表\n第一单元 记录生活\n大单元\n1-1\n画中的生活\n1-2\n流淌的情感\n第二单元 多彩的世界\n大单元\n2-1\n色彩的渐变\n2-2\n渐变的节奏\n2-3\n多彩的生活\n第三单元 辽阔的海洋\n大单元\n3-1\n奇异的海洋生物\n3-"
+          },
+          "lesson_body": {
+            "found": true,
+            "tag": "SECTION",
+            "id": "",
+            "className": "nb-workspace",
+            "rect": {
+              "x": 326,
+              "y": 227,
+              "width": 635,
+              "height": 446,
+              "right": 961,
+              "bottom": 673
+            },
+            "text": "第二单元 多彩的世界\n2-1《色彩的渐变》\n进入编辑\n更多\n待教师确认\n需补充 4 项材料\n可生成 4 类课堂材料\n确认后再同步\n查看状态\n预览中\n已知材料 5\n需补充 4 项材料\n可生成 4 类课堂材料\n确认后再同步\n依据与材料\n查看\n编辑\n一、本课依据\n进入编辑\n本课对应三年级第二单元《多彩的世界》第1课《色彩的渐变》，教材页码为第6页。\n教材呈现自然中的色彩渐变、色彩明度与纯度变化、渐变排列游戏和学生作品。\n本地旧 AI 教学资料"
+          },
+          "teaching_process": {
+            "found": true,
+            "tag": "SECTION",
+            "id": "nb-section-teaching-process",
+            "className": "nb-doc-section nb-process-section",
+            "rect": {
+              "x": 360,
+              "y": 1763,
+              "width": 560,
+              "height": 3143,
+              "right": 920,
+              "bottom": 4906
+            },
+            "text": "六、教学过程\n重点关注课堂如何推进\n观察比较型 · 约5分钟 原模板 · 已在原模板中\n1. 看见渐变\n进入编辑\n\n引导学生观察生活和教材图中的色彩连续变化，初步建立渐变感知。\n\n师\n教师组织\n静看图片，先找颜色从哪里变到哪里\n用手指出方向，再用一句话说出来\n用“慢慢变”引出本课的渐变\n生\n学生学习\n\n能指出颜色变化方向，并用“从___到___”说一句。\n\n话\n关键话术\n\n先别急着说颜色名字，看看颜色是从哪里慢慢变到哪里的。\n\n助\n小教"
+          },
+          "right_rail": {
+            "found": true,
+            "tag": "DIV",
+            "id": "",
+            "className": "courseware-rail is-light-preview",
+            "rect": {
+              "x": 1012,
+              "y": 248,
+              "width": 286,
+              "height": 548,
+              "right": 1298,
+              "bottom": 796
+            },
+            "text": "下游影响预览\n轻预览\n课件制作\nP6 课堂联动\n待教师确认\n1. 看见渐变 · S01 / S02\n\n屏幕：静看图片，找到颜色慢慢变；从哪里到哪里，说一句\n\n材料：任务1 找一找：颜色从哪里变到哪里｜评价：看见变化\n\n小教：先让学生指出起点和终点，不急着讲术语。\n\n查看其余 4 个环节\n教师下一步\n预览动作\n继续打磨教学过程\n预览课堂材料\n准备导出预览文件\n暂不采用\n本页四个教师动作均为 仅预览演示：不保存、不导出、不自动保存、不进入正"
+          },
+          "bottom_xiaojiao": {
+            "found": true,
+            "tag": "SECTION",
+            "id": "",
+            "className": "xiaobei-chat-entry",
+            "rect": {
+              "x": 0,
+              "y": 680,
+              "width": 1366,
+              "height": 88,
+              "right": 1366,
+              "bottom": 768
+            },
+            "text": "小\n上传资料\n语音输入\n发送"
+          }
+        },
+        "v2_components": {
+          "tool_rail_grouped": true,
+          "tool_groups": [
+            {
+              "tier": "primary",
+              "label": "常用",
+              "buttons": [
+                {
+                  "tool": "textbook",
+                  "label": "教材解析"
+                },
+                {
+                  "tool": "edit",
+                  "label": "进入编辑"
+                },
+                {
+                  "tool": "xiaojiao",
+                  "label": "小教推进"
+                }
+              ]
+            },
+            {
+              "tier": "secondary",
+              "label": "设计工具",
+              "buttons": [
+                {
+                  "tool": "unit",
+                  "label": "单元重组"
+                },
+                {
+                  "tool": "split",
+                  "label": "拆课"
+                },
+                {
+                  "tool": "weekly",
+                  "label": "周课表"
+                },
+                {
+                  "tool": "flow",
+                  "label": "课堂流程"
+                },
+                {
+                  "tool": "worksheet",
+                  "label": "学习单"
+                },
+                {
+                  "tool": "reschedule",
+                  "label": "重排工具"
+                }
+              ]
+            },
+            {
+              "tier": "more",
+              "label": "更多",
+              "buttons": [
+                {
+                  "tool": "search",
+                  "label": "知识库检索"
+                },
+                {
+                  "tool": "xiaomei",
+                  "label": "交给小美"
+                },
+                {
+                  "tool": "xiaoping",
+                  "label": "调用小评"
+                },
+                {
+                  "tool": "xiaoguan",
+                  "label": "调用小管"
+                }
+              ]
+            }
+          ],
+          "tool_group_tiers": [
+            "primary",
+            "secondary",
+            "more"
+          ],
+          "tool_button_count": 13,
+          "header_chips": [
+            "待教师确认",
+            "需补充 4 项材料",
+            "可生成 4 类课堂材料",
+            "确认后再同步"
+          ],
+          "required_copy_visible": [
+            "需补充 4 项材料",
+            "可生成 4 类课堂材料",
+            "确认后再同步"
+          ],
+          "replaced_copy_visible": [],
+          "right_rail_title": "下游影响预览",
+          "right_rail_summary_present": true,
+          "right_rail_more_present": true,
+          "right_rail_more_open": false,
+          "current_impact_count": 1,
+          "folded_impact_count": 7,
+          "legacy_rail_more_present": true,
+          "legacy_rail_more_open": false,
+          "legacy_current_impact_count": 1,
+          "legacy_folded_impact_count": 4,
+          "legacy_visible_impact_count": 1,
+          "current_lesson_markers": 1,
+          "xiaojiao_placeholder": "告诉小教：要补材料、改这一段，还是继续生成课堂联动？",
+          "xiaojiao_space_aware": true
+        },
+        "layout": {
+          "tool_rail": {
+            "x": 62,
+            "y": 141,
+            "width": 1286,
+            "height": 44,
+            "right": 1348,
+            "bottom": 185
+          },
+          "right_rail": {
+            "x": 1012,
+            "y": 248,
+            "width": 286,
+            "height": 548,
+            "right": 1298,
+            "bottom": 796
+          },
+          "bottom_xiaojiao": {
+            "x": 0,
+            "y": 680,
+            "width": 1366,
+            "height": 88,
+            "right": 1366,
+            "bottom": 768
+          },
+          "lesson_header": {
+            "x": 360,
+            "y": 276,
+            "width": 560,
+            "height": 63,
+            "right": 920,
+            "bottom": 339
+          },
+          "hero_actions": {
+            "x": 826,
+            "y": 276,
+            "width": 94,
+            "height": 34,
+            "right": 920,
+            "bottom": 310
+          },
+          "scene": {
+            "x": 18,
+            "y": 213,
+            "width": 1315,
+            "height": 474,
+            "right": 1333,
+            "bottom": 687
+          },
+          "binder": {
+            "x": 28,
+            "y": 227,
+            "width": 957,
+            "height": 442,
+            "right": 985,
+            "bottom": 669
+          },
+          "left_panel": {
+            "x": 42,
+            "y": 227,
+            "width": 260,
+            "height": 446,
+            "right": 302,
+            "bottom": 673
+          },
+          "gutter": {
+            "x": 302,
+            "y": 227,
+            "width": 24,
+            "height": 446,
+            "right": 326,
+            "bottom": 673
+          },
+          "lesson_workspace": {
+            "x": 326,
+            "y": 227,
+            "width": 635,
+            "height": 446,
+            "right": 961,
+            "bottom": 673
+          },
+          "internal_green_remainder_px": 38,
+          "workspace_width_ratio": 0.465,
+          "right_rail_width_ratio": 0.209,
+          "tool_rail_overflows_x": false,
+          "right_rail_overflows_x": false,
+          "bottom_xiaojiao_overlaps_lesson_header": false,
+          "bottom_xiaojiao_overlaps_hero_actions": false
+        },
+        "v2a_interactions": {
+          "gutter_resizable": true,
+          "gutter_role": "separator",
+          "gutter_tabindex": "0",
+          "gutter_aria_label": "调整左侧备课本宽度",
+          "panel_opacity_rest": "0.84",
+          "panel_filter_rest": "saturate(0.88) brightness(1.04)",
+          "panel_opacity_focus": "0.98",
+          "panel_filter_focus": "saturate(1.04) brightness(1.1)",
+          "panel_width_before_key": 260,
+          "panel_width_after_key": 260,
+          "keyboard_resize_changed": false
+        },
+        "v2b_toolbar": {
+          "primary_buttons": [
+            {
+              "tool": "textbook",
+              "text": "教材解析",
+              "button_rect": {
+                "x": 69,
+                "y": 146,
+                "width": 118,
+                "height": 34,
+                "right": 187,
+                "bottom": 180
+              },
+              "label_rect": {
+                "x": 112,
+                "y": 156,
+                "width": 56,
+                "height": 14,
+                "right": 168,
+                "bottom": 170
+              },
+              "label_nowrap": true,
+              "has_svg_icon": true
+            },
+            {
+              "tool": "edit",
+              "text": "进入编辑",
+              "button_rect": {
+                "x": 192,
+                "y": 146,
+                "width": 118,
+                "height": 34,
+                "right": 310,
+                "bottom": 180
+              },
+              "label_rect": {
+                "x": 235,
+                "y": 156,
+                "width": 56,
+                "height": 14,
+                "right": 291,
+                "bottom": 170
+              },
+              "label_nowrap": true,
+              "has_svg_icon": true
+            },
+            {
+              "tool": "xiaojiao",
+              "text": "小教推进",
+              "button_rect": {
+                "x": 315,
+                "y": 146,
+                "width": 118,
+                "height": 34,
+                "right": 433,
+                "bottom": 180
+              },
+              "label_rect": {
+                "x": 358,
+                "y": 156,
+                "width": 56,
+                "height": 14,
+                "right": 414,
+                "bottom": 170
+              },
+              "label_nowrap": true,
+              "has_svg_icon": true
+            }
+          ],
+          "primary_button_count": 3,
+          "primary_all_single_line": true,
+          "primary_all_svg_icons": true,
+          "full_width_scene": true,
+          "binder_starts_left": true,
+          "rail_reaches_right": true
+        },
+        "forbidden_visible_terms": [],
+        "body_text_length": 3318,
+        "body_text_sample": "✦\n师维\n| 教师AI工作台\n大厅\n教室\n备课室\n课堂观察\n作品馆\n知识馆\n档案室\n通知\n2\n教师账号\n2025学年第二学期\n苏少版美术\n三年级\n16周\n备课室\n· 备课本\n周课表\n备课本\n班级排课\n学期规划\nAI\n教材解析\n进入编辑\n小教推进\n三年级美术 · 2025学年第二学期\n来源：正式课表 + 2025学年第二学期三年级美术教学工作计划\n8节\n正式课位\n1-2\n当前课例\n4项\n待确认\n0次\n写回\n学期工作\n计划\n学期规划\n排课\n班级进度与排课\n周历\n周课表\n第一单元 记录生活\n大单元\n1-1\n画中的生活\n1-2\n流淌的情感\n第二单元 多彩的世界\n大单元\n2-1\n色彩的渐变\n2-2\n渐变的节奏\n2-3\n多彩的生活\n第三单元 辽阔的海洋\n大单元\n3-1\n奇异的海洋生物\n3-2\n跳动的蓝色心脏\n3-3\n守护生命的摇篮\n第四单元 红领巾告诉我\n大单元\n4-1\n种下红色种子\n4-2\n传承红色精神\n专题 青绿中国色\n大单元\nT-1\n青绿中国色\n第五单元 足下生辉\n大单元\n5-1\n走过四季\n5-2\n魅力鞋汇\n5-3\n时空“履”行\n第六单元 装点生活\n大单元\n6-1\n纹样有特点\n6-2\n纹样的魅力\n第七单元 虎虎生威\n大单元\n7-1\n虎虎虎\n7-2\n巧手做老虎\n第八单元 成长日记\n大单元\n8-1\n蓬勃的生命\n8-2\n奔跑的少年\n8-3\n未来的我们\n迁移拓展\n大单元\nX-1\n迁移拓展\n第二单元 多彩的世界\n2-1《色彩的渐变》\n进入编辑\n更多\n待教师确认\n需补充 4 项材料\n可生成 4 类课堂材料\n确认后再同步\n查看状态\n预览中\n已知材料 5\n需补充 4 项材料\n可生成 4 类课堂材料\n确认后再同步\n依据与材料\n查看\n编辑\n一、本课依据\n进入编辑\n本课对应三年级第二单元《多彩的世界》第1课《色彩的渐变》，教材页码为第6页。\n教材呈现自然中的色彩渐变、色彩明度与纯度变化、渐变排列游戏和学生作品。\n本地旧 AI 教学资料只能作为渐变技法参考，不能作为教材标准或字段标准。\n教材依据\n已定位\n二、学情分析\n进入编辑\n三年级学生能直观看到颜色深浅、浓淡和鲜灰差异，但容易把渐变理解为把几种颜色并排涂上去。\n他们需要通过色卡排列、颜料试色或纸条排序，把颜色慢慢变化的规律变成可操作步骤。\n本版学情是备课预设，后续应接入课堂记录和教师确认修正。\n待确认\n三、教学目标\n进入编辑\n观察自然和作品中的色彩渐变，知道明度、纯度会影响渐变效果。\n能用调色、拼摆或绘画方式表现有秩序的色彩渐变。\n感受色彩渐变带来的节奏、层次和视觉美感。\n待确认\n四、教学重难点\n进入编辑\n重点：发现色彩由深到浅、由鲜到灰、由一种颜色逐步过渡到另一种颜色的变化。\n难点：让渐变有规律、有层次，不变成随意涂色或简单排色。\n待确认\n五、教学准备\n进入编辑\n教师准备教材页图、渐变色阶示例、试色纸和可视化调色步骤。\n学生准备水彩笔、油画棒或水粉材料，保留试色过程作为证据。\n待确认\n六、教学过程\n重点关注课堂如何推进\n观察比较型 · 约5分钟 原模板 · 已在原模板中\n1. 看见渐变\n进入编辑\n\n引导学生观察生活和教材图中的色彩连续变化，初步建立渐变感知。\n\n师\n教师组织\n静看图片，先找颜色从哪里变到哪里\n用手指出方向，再用一句话说出来\n用“慢慢变”引出本课的渐变\n生\n学生学习\n\n能指出颜色变化方向，并用“从___到___”说一句。\n\n话\n关键话术\n\n先别急着说颜色名字，看看颜色是从哪里慢慢变到哪里的。\n\n助\n小教提醒\n\n先让学生指出起点和终点，不急着讲术语。\n\n大屏 S01 / S02\n学习单 任务1 找一找：颜色从哪里变到哪里\n观察 看见变化\n小教上下文已挂住\n展开本环节 micro-step、大屏、支架和证据\n概念辨析型 · 约7分钟 原模板 · 已在原模板中\n2. 分清亮暗与鲜灰\n进入编辑\n\n引导学生用儿童"
+      },
+      "pass": true
+    },
+    {
+      "id": "after_v2b_1600",
+      "label": "After: V2B R97B full-width toolbar/icon polish at 1600",
+      "source_path": "outputs/1013V_VISUAL_SYSTEM_POLISH_LINE/V2B_R97B_FULL_WIDTH_TOOLBAR_ICON_POLISH/r97b_v2b_full_width_polish_preview.html",
+      "screenshot": "screenshots/after_v2b_1600.png",
+      "viewport": {
+        "width": 1600,
+        "height": 1000,
+        "deviceScaleFactor": 1
+      },
+      "after_v2a": true,
+      "url": "http://127.0.0.1:56492/outputs/1013V_VISUAL_SYSTEM_POLISH_LINE/V2B_R97B_FULL_WIDTH_TOOLBAR_ICON_POLISH/r97b_v2b_full_width_polish_preview.html",
+      "screenshot_bytes": 661835,
+      "screenshot_dimensions": {
+        "width": 1600,
+        "height": 1000
+      },
+      "dom_metrics": {
+        "viewport": {
+          "width": 1600,
+          "height": 1000,
+          "devicePixelRatio": 1
+        },
+        "title": "师维 · 备课室 | R104E P6 展开区密度修复",
+        "stage": "1013R_R21",
+        "current_shell": "R97B",
+        "r220b_shell_binding": "true",
+        "derived_v1_polish": true,
+        "derived_v2_polish": true,
+        "v2_derived_preview": true,
+        "derived_v2a_polish": true,
+        "v2a_derived_preview": true,
+        "derived_v2b_polish": true,
+        "v2b_derived_preview": true,
+        "has_ownership_map": true,
+        "has_resolve_shell_layer": true,
+        "has_resolve_render_slot": true,
+        "shell_layers": {
+          "app_shell": {
+            "found": true,
+            "tag": "HEADER",
+            "id": "",
+            "className": "topbar",
+            "rect": {
+              "x": 0,
+              "y": 0,
+              "width": 1600,
+              "height": 67,
+              "right": 1600,
+              "bottom": 67
+            }
+          },
+          "workspace_shell": {
+            "found": true,
+            "tag": "SECTION",
+            "id": "",
+            "className": "context-bar",
+            "rect": {
+              "x": 0,
+              "y": 67,
+              "width": 1600,
+              "height": 65,
+              "right": 1600,
+              "bottom": 132
+            }
+          },
+          "render_surface": {
+            "found": true,
+            "tag": "SECTION",
+            "id": "",
+            "className": "prep-render-canvas",
+            "rect": {
+              "x": 0,
+              "y": 132,
+              "width": 1600,
+              "height": 796,
+              "right": 1600,
+              "bottom": 928
+            }
+          },
+          "lesson_content_renderer": {
+            "found": true,
+            "tag": "SECTION",
+            "id": "",
+            "className": "nb-workspace",
+            "rect": {
+              "x": 327,
+              "y": 227,
+              "width": 720,
+              "height": 678,
+              "right": 1047,
+              "bottom": 905
+            }
+          },
+          "right_rail": {
+            "found": true,
+            "tag": "DIV",
+            "id": "",
+            "className": "courseware-rail is-light-preview",
+            "rect": {
+              "x": 1188,
+              "y": 248,
+              "width": 330,
+              "height": 530,
+              "right": 1518,
+              "bottom": 778
+            }
+          },
+          "bottom_xiaojiao": {
+            "found": true,
+            "tag": "SECTION",
+            "id": "",
+            "className": "xiaobei-chat-entry",
+            "rect": {
+              "x": 0,
+              "y": 912,
+              "width": 1600,
+              "height": 88,
+              "right": 1600,
+              "bottom": 1000
+            }
+          }
+        },
+        "render_slots": {
+          "app_topbar": {
+            "found": true,
+            "tag": "HEADER",
+            "id": "",
+            "className": "topbar",
+            "rect": {
+              "x": 0,
+              "y": 0,
+              "width": 1600,
+              "height": 67,
+              "right": 1600,
+              "bottom": 67
+            },
+            "text": "✦\n师维\n| 教师AI工作台\n大厅\n教室\n备课室\n课堂观察\n作品馆\n知识馆\n档案室\n通知\n2\n教师账号"
+          },
+          "render_stage": {
+            "found": true,
+            "tag": "DIV",
+            "id": "canvasStage",
+            "className": "canvas-stage",
+            "rect": {
+              "x": 0,
+              "y": 195,
+              "width": 1600,
+              "height": 733,
+              "right": 1600,
+              "bottom": 928
+            },
+            "text": "三年级美术 · 2025学年第二学期\n来源：正式课表 + 2025学年第二学期三年级美术教学工作计划\n8节\n正式课位\n1-2\n当前课例\n4项\n待确认\n0次\n写回\n学期工作\n计划\n学期规划\n排课\n班级进度与排课\n周历\n周课表\n第一单元 记录生活\n大单元\n1-1\n画中的生活\n1-2\n流淌的情感\n第二单元 多彩的世界\n大单元\n2-1\n色彩的渐变\n2-2\n渐变的节奏\n2-3\n多彩的生活\n第三单元 辽阔的海洋\n大单元\n3-1\n奇异的海洋生物\n3-"
+          },
+          "active_render_layer": {
+            "found": true,
+            "tag": "DIV",
+            "id": "renderLayer",
+            "className": "render-layer",
+            "rect": {
+              "x": 18,
+              "y": 213,
+              "width": 1549,
+              "height": 706,
+              "right": 1567,
+              "bottom": 919
+            },
+            "text": "三年级美术 · 2025学年第二学期\n来源：正式课表 + 2025学年第二学期三年级美术教学工作计划\n8节\n正式课位\n1-2\n当前课例\n4项\n待确认\n0次\n写回\n学期工作\n计划\n学期规划\n排课\n班级进度与排课\n周历\n周课表\n第一单元 记录生活\n大单元\n1-1\n画中的生活\n1-2\n流淌的情感\n第二单元 多彩的世界\n大单元\n2-1\n色彩的渐变\n2-2\n渐变的节奏\n2-3\n多彩的生活\n第三单元 辽阔的海洋\n大单元\n3-1\n奇异的海洋生物\n3-"
+          },
+          "left_unit_tree": {
+            "found": true,
+            "tag": "ASIDE",
+            "id": "",
+            "className": "nb-panel",
+            "rect": {
+              "x": 42,
+              "y": 227,
+              "width": 261,
+              "height": 678,
+              "right": 303,
+              "bottom": 905
+            },
+            "text": "三年级美术 · 2025学年第二学期\n来源：正式课表 + 2025学年第二学期三年级美术教学工作计划\n8节\n正式课位\n1-2\n当前课例\n4项\n待确认\n0次\n写回\n学期工作\n计划\n学期规划\n排课\n班级进度与排课\n周历\n周课表\n第一单元 记录生活\n大单元\n1-1\n画中的生活\n1-2\n流淌的情感\n第二单元 多彩的世界\n大单元\n2-1\n色彩的渐变\n2-2\n渐变的节奏\n2-3\n多彩的生活\n第三单元 辽阔的海洋\n大单元\n3-1\n奇异的海洋生物\n3-"
+          },
+          "lesson_body": {
+            "found": true,
+            "tag": "SECTION",
+            "id": "",
+            "className": "nb-workspace",
+            "rect": {
+              "x": 327,
+              "y": 227,
+              "width": 720,
+              "height": 678,
+              "right": 1047,
+              "bottom": 905
+            },
+            "text": "第二单元 多彩的世界\n2-1《色彩的渐变》\n进入编辑\n更多\n待教师确认\n需补充 4 项材料\n可生成 4 类课堂材料\n确认后再同步\n查看状态\n预览中\n已知材料 5\n需补充 4 项材料\n可生成 4 类课堂材料\n确认后再同步\n依据与材料\n查看\n编辑\n一、本课依据\n进入编辑\n本课对应三年级第二单元《多彩的世界》第1课《色彩的渐变》，教材页码为第6页。\n教材呈现自然中的色彩渐变、色彩明度与纯度变化、渐变排列游戏和学生作品。\n本地旧 AI 教学资料"
+          },
+          "teaching_process": {
+            "found": true,
+            "tag": "SECTION",
+            "id": "nb-section-teaching-process",
+            "className": "nb-doc-section nb-process-section",
+            "rect": {
+              "x": 377,
+              "y": 1679,
+              "width": 619,
+              "height": 3023,
+              "right": 996,
+              "bottom": 4701
+            },
+            "text": "六、教学过程\n重点关注课堂如何推进\n观察比较型 · 约5分钟 原模板 · 已在原模板中\n1. 看见渐变\n进入编辑\n\n引导学生观察生活和教材图中的色彩连续变化，初步建立渐变感知。\n\n师\n教师组织\n静看图片，先找颜色从哪里变到哪里\n用手指出方向，再用一句话说出来\n用“慢慢变”引出本课的渐变\n生\n学生学习\n\n能指出颜色变化方向，并用“从___到___”说一句。\n\n话\n关键话术\n\n先别急着说颜色名字，看看颜色是从哪里慢慢变到哪里的。\n\n助\n小教"
+          },
+          "right_rail": {
+            "found": true,
+            "tag": "DIV",
+            "id": "",
+            "className": "courseware-rail is-light-preview",
+            "rect": {
+              "x": 1188,
+              "y": 248,
+              "width": 330,
+              "height": 530,
+              "right": 1518,
+              "bottom": 778
+            },
+            "text": "下游影响预览\n轻预览\n课件制作\nP6 课堂联动\n待教师确认\n1. 看见渐变 · S01 / S02\n\n屏幕：静看图片，找到颜色慢慢变；从哪里到哪里，说一句\n\n材料：任务1 找一找：颜色从哪里变到哪里｜评价：看见变化\n\n小教：先让学生指出起点和终点，不急着讲术语。\n\n查看其余 4 个环节\n教师下一步\n预览动作\n继续打磨教学过程\n预览课堂材料\n准备导出预览文件\n暂不采用\n本页四个教师动作均为 仅预览演示：不保存、不导出、不自动保存、不进入正"
+          },
+          "bottom_xiaojiao": {
+            "found": true,
+            "tag": "SECTION",
+            "id": "",
+            "className": "xiaobei-chat-entry",
+            "rect": {
+              "x": 0,
+              "y": 912,
+              "width": 1600,
+              "height": 88,
+              "right": 1600,
+              "bottom": 1000
+            },
+            "text": "小\n上传资料\n语音输入\n发送"
+          }
+        },
+        "v2_components": {
+          "tool_rail_grouped": true,
+          "tool_groups": [
+            {
+              "tier": "primary",
+              "label": "常用",
+              "buttons": [
+                {
+                  "tool": "textbook",
+                  "label": "教材解析"
+                },
+                {
+                  "tool": "edit",
+                  "label": "进入编辑"
+                },
+                {
+                  "tool": "xiaojiao",
+                  "label": "小教推进"
+                }
+              ]
+            },
+            {
+              "tier": "secondary",
+              "label": "设计工具",
+              "buttons": [
+                {
+                  "tool": "unit",
+                  "label": "单元重组"
+                },
+                {
+                  "tool": "split",
+                  "label": "拆课"
+                },
+                {
+                  "tool": "weekly",
+                  "label": "周课表"
+                },
+                {
+                  "tool": "flow",
+                  "label": "课堂流程"
+                },
+                {
+                  "tool": "worksheet",
+                  "label": "学习单"
+                },
+                {
+                  "tool": "reschedule",
+                  "label": "重排工具"
+                }
+              ]
+            },
+            {
+              "tier": "more",
+              "label": "更多",
+              "buttons": [
+                {
+                  "tool": "search",
+                  "label": "知识库检索"
+                },
+                {
+                  "tool": "xiaomei",
+                  "label": "交给小美"
+                },
+                {
+                  "tool": "xiaoping",
+                  "label": "调用小评"
+                },
+                {
+                  "tool": "xiaoguan",
+                  "label": "调用小管"
+                }
+              ]
+            }
+          ],
+          "tool_group_tiers": [
+            "primary",
+            "secondary",
+            "more"
+          ],
+          "tool_button_count": 13,
+          "header_chips": [
+            "待教师确认",
+            "需补充 4 项材料",
+            "可生成 4 类课堂材料",
+            "确认后再同步"
+          ],
+          "required_copy_visible": [
+            "需补充 4 项材料",
+            "可生成 4 类课堂材料",
+            "确认后再同步"
+          ],
+          "replaced_copy_visible": [],
+          "right_rail_title": "下游影响预览",
+          "right_rail_summary_present": true,
+          "right_rail_more_present": true,
+          "right_rail_more_open": false,
+          "current_impact_count": 1,
+          "folded_impact_count": 7,
+          "legacy_rail_more_present": true,
+          "legacy_rail_more_open": false,
+          "legacy_current_impact_count": 1,
+          "legacy_folded_impact_count": 4,
+          "legacy_visible_impact_count": 1,
+          "current_lesson_markers": 1,
+          "xiaojiao_placeholder": "告诉小教：要补材料、改这一段，还是继续生成课堂联动？",
+          "xiaojiao_space_aware": true
+        },
+        "layout": {
+          "tool_rail": {
+            "x": 62,
+            "y": 141,
+            "width": 1520,
+            "height": 44,
+            "right": 1582,
+            "bottom": 185
+          },
+          "right_rail": {
+            "x": 1188,
+            "y": 248,
+            "width": 330,
+            "height": 530,
+            "right": 1518,
+            "bottom": 778
+          },
+          "bottom_xiaojiao": {
+            "x": 0,
+            "y": 912,
+            "width": 1600,
+            "height": 88,
+            "right": 1600,
+            "bottom": 1000
+          },
+          "lesson_header": {
+            "x": 377,
+            "y": 276,
+            "width": 619,
+            "height": 63,
+            "right": 996,
+            "bottom": 339
+          },
+          "hero_actions": {
+            "x": 902,
+            "y": 276,
+            "width": 94,
+            "height": 34,
+            "right": 996,
+            "bottom": 310
+          },
+          "scene": {
+            "x": 18,
+            "y": 213,
+            "width": 1549,
+            "height": 706,
+            "right": 1567,
+            "bottom": 919
+          },
+          "binder": {
+            "x": 28,
+            "y": 227,
+            "width": 1131,
+            "height": 674,
+            "right": 1159,
+            "bottom": 901
+          },
+          "left_panel": {
+            "x": 42,
+            "y": 227,
+            "width": 261,
+            "height": 678,
+            "right": 303,
+            "bottom": 905
+          },
+          "gutter": {
+            "x": 303,
+            "y": 227,
+            "width": 24,
+            "height": 678,
+            "right": 327,
+            "bottom": 905
+          },
+          "lesson_workspace": {
+            "x": 327,
+            "y": 227,
+            "width": 720,
+            "height": 678,
+            "right": 1047,
+            "bottom": 905
+          },
+          "internal_green_remainder_px": 126,
+          "workspace_width_ratio": 0.45,
+          "right_rail_width_ratio": 0.206,
+          "tool_rail_overflows_x": false,
+          "right_rail_overflows_x": false,
+          "bottom_xiaojiao_overlaps_lesson_header": false,
+          "bottom_xiaojiao_overlaps_hero_actions": false
+        },
+        "v2a_interactions": {
+          "gutter_resizable": true,
+          "gutter_role": "separator",
+          "gutter_tabindex": "0",
+          "gutter_aria_label": "调整左侧备课本宽度",
+          "panel_opacity_rest": "0.84",
+          "panel_filter_rest": "saturate(0.88) brightness(1.04)",
+          "panel_opacity_focus": "0.98",
+          "panel_filter_focus": "saturate(1.04) brightness(1.1)",
+          "panel_width_before_key": 261,
+          "panel_width_after_key": 261,
+          "keyboard_resize_changed": false
+        },
+        "v2b_toolbar": {
+          "primary_buttons": [
+            {
+              "tool": "textbook",
+              "text": "教材解析",
+              "button_rect": {
+                "x": 108,
+                "y": 146,
+                "width": 118,
+                "height": 34,
+                "right": 226,
+                "bottom": 180
+              },
+              "label_rect": {
+                "x": 151,
+                "y": 156,
+                "width": 56,
+                "height": 14,
+                "right": 207,
+                "bottom": 170
+              },
+              "label_nowrap": true,
+              "has_svg_icon": true
+            },
+            {
+              "tool": "edit",
+              "text": "进入编辑",
+              "button_rect": {
+                "x": 231,
+                "y": 146,
+                "width": 118,
+                "height": 34,
+                "right": 349,
+                "bottom": 180
+              },
+              "label_rect": {
+                "x": 274,
+                "y": 156,
+                "width": 56,
+                "height": 14,
+                "right": 330,
+                "bottom": 170
+              },
+              "label_nowrap": true,
+              "has_svg_icon": true
+            },
+            {
+              "tool": "xiaojiao",
+              "text": "小教推进",
+              "button_rect": {
+                "x": 354,
+                "y": 146,
+                "width": 118,
+                "height": 34,
+                "right": 472,
+                "bottom": 180
+              },
+              "label_rect": {
+                "x": 397,
+                "y": 156,
+                "width": 56,
+                "height": 14,
+                "right": 453,
+                "bottom": 170
+              },
+              "label_nowrap": true,
+              "has_svg_icon": true
+            }
+          ],
+          "primary_button_count": 3,
+          "primary_all_single_line": true,
+          "primary_all_svg_icons": true,
+          "full_width_scene": true,
+          "binder_starts_left": true,
+          "rail_reaches_right": true
+        },
+        "forbidden_visible_terms": [],
+        "body_text_length": 3329,
+        "body_text_sample": "✦\n师维\n| 教师AI工作台\n大厅\n教室\n备课室\n课堂观察\n作品馆\n知识馆\n档案室\n通知\n2\n教师账号\n2025学年第二学期\n苏少版美术\n三年级\n16周\n备课室\n· 备课本\n周课表\n备课本\n班级排课\n学期规划\nAI\n常用\n教材解析\n进入编辑\n小教推进\n设计工具\n更多\n三年级美术 · 2025学年第二学期\n来源：正式课表 + 2025学年第二学期三年级美术教学工作计划\n8节\n正式课位\n1-2\n当前课例\n4项\n待确认\n0次\n写回\n学期工作\n计划\n学期规划\n排课\n班级进度与排课\n周历\n周课表\n第一单元 记录生活\n大单元\n1-1\n画中的生活\n1-2\n流淌的情感\n第二单元 多彩的世界\n大单元\n2-1\n色彩的渐变\n2-2\n渐变的节奏\n2-3\n多彩的生活\n第三单元 辽阔的海洋\n大单元\n3-1\n奇异的海洋生物\n3-2\n跳动的蓝色心脏\n3-3\n守护生命的摇篮\n第四单元 红领巾告诉我\n大单元\n4-1\n种下红色种子\n4-2\n传承红色精神\n专题 青绿中国色\n大单元\nT-1\n青绿中国色\n第五单元 足下生辉\n大单元\n5-1\n走过四季\n5-2\n魅力鞋汇\n5-3\n时空“履”行\n第六单元 装点生活\n大单元\n6-1\n纹样有特点\n6-2\n纹样的魅力\n第七单元 虎虎生威\n大单元\n7-1\n虎虎虎\n7-2\n巧手做老虎\n第八单元 成长日记\n大单元\n8-1\n蓬勃的生命\n8-2\n奔跑的少年\n8-3\n未来的我们\n迁移拓展\n大单元\nX-1\n迁移拓展\n第二单元 多彩的世界\n2-1《色彩的渐变》\n进入编辑\n更多\n待教师确认\n需补充 4 项材料\n可生成 4 类课堂材料\n确认后再同步\n查看状态\n预览中\n已知材料 5\n需补充 4 项材料\n可生成 4 类课堂材料\n确认后再同步\n依据与材料\n查看\n编辑\n一、本课依据\n进入编辑\n本课对应三年级第二单元《多彩的世界》第1课《色彩的渐变》，教材页码为第6页。\n教材呈现自然中的色彩渐变、色彩明度与纯度变化、渐变排列游戏和学生作品。\n本地旧 AI 教学资料只能作为渐变技法参考，不能作为教材标准或字段标准。\n教材依据\n已定位\n二、学情分析\n进入编辑\n三年级学生能直观看到颜色深浅、浓淡和鲜灰差异，但容易把渐变理解为把几种颜色并排涂上去。\n他们需要通过色卡排列、颜料试色或纸条排序，把颜色慢慢变化的规律变成可操作步骤。\n本版学情是备课预设，后续应接入课堂记录和教师确认修正。\n待确认\n三、教学目标\n进入编辑\n观察自然和作品中的色彩渐变，知道明度、纯度会影响渐变效果。\n能用调色、拼摆或绘画方式表现有秩序的色彩渐变。\n感受色彩渐变带来的节奏、层次和视觉美感。\n待确认\n四、教学重难点\n进入编辑\n重点：发现色彩由深到浅、由鲜到灰、由一种颜色逐步过渡到另一种颜色的变化。\n难点：让渐变有规律、有层次，不变成随意涂色或简单排色。\n待确认\n五、教学准备\n进入编辑\n教师准备教材页图、渐变色阶示例、试色纸和可视化调色步骤。\n学生准备水彩笔、油画棒或水粉材料，保留试色过程作为证据。\n待确认\n六、教学过程\n重点关注课堂如何推进\n观察比较型 · 约5分钟 原模板 · 已在原模板中\n1. 看见渐变\n进入编辑\n\n引导学生观察生活和教材图中的色彩连续变化，初步建立渐变感知。\n\n师\n教师组织\n静看图片，先找颜色从哪里变到哪里\n用手指出方向，再用一句话说出来\n用“慢慢变”引出本课的渐变\n生\n学生学习\n\n能指出颜色变化方向，并用“从___到___”说一句。\n\n话\n关键话术\n\n先别急着说颜色名字，看看颜色是从哪里慢慢变到哪里的。\n\n助\n小教提醒\n\n先让学生指出起点和终点，不急着讲术语。\n\n大屏 S01 / S02\n学习单 任务1 找一找：颜色从哪里变到哪里\n观察 看见变化\n小教上下文已挂住\n展开本环节 micro-step、大屏、支架和证据\n概念辨析型 · 约7分钟 原模板 · 已在原模板中\n2. 分清亮暗与鲜灰\n进入"
+      },
+      "pass": true
+    },
+    {
+      "id": "after_v2b_1920",
+      "label": "After: V2B R97B full-width toolbar/icon polish at 1920",
+      "source_path": "outputs/1013V_VISUAL_SYSTEM_POLISH_LINE/V2B_R97B_FULL_WIDTH_TOOLBAR_ICON_POLISH/r97b_v2b_full_width_polish_preview.html",
+      "screenshot": "screenshots/after_v2b_1920.png",
+      "viewport": {
+        "width": 1920,
+        "height": 1080,
+        "deviceScaleFactor": 1
+      },
+      "after_v2a": true,
+      "url": "http://127.0.0.1:56492/outputs/1013V_VISUAL_SYSTEM_POLISH_LINE/V2B_R97B_FULL_WIDTH_TOOLBAR_ICON_POLISH/r97b_v2b_full_width_polish_preview.html",
+      "screenshot_bytes": 741973,
+      "screenshot_dimensions": {
+        "width": 1920,
+        "height": 1080
+      },
+      "dom_metrics": {
+        "viewport": {
+          "width": 1920,
+          "height": 1080,
+          "devicePixelRatio": 1
+        },
+        "title": "师维 · 备课室 | R104E P6 展开区密度修复",
+        "stage": "1013R_R21",
+        "current_shell": "R97B",
+        "r220b_shell_binding": "true",
+        "derived_v1_polish": true,
+        "derived_v2_polish": true,
+        "v2_derived_preview": true,
+        "derived_v2a_polish": true,
+        "v2a_derived_preview": true,
+        "derived_v2b_polish": true,
+        "v2b_derived_preview": true,
+        "has_ownership_map": true,
+        "has_resolve_shell_layer": true,
+        "has_resolve_render_slot": true,
+        "shell_layers": {
+          "app_shell": {
+            "found": true,
+            "tag": "HEADER",
+            "id": "",
+            "className": "topbar",
+            "rect": {
+              "x": 0,
+              "y": 0,
+              "width": 1920,
+              "height": 67,
+              "right": 1920,
+              "bottom": 67
+            }
+          },
+          "workspace_shell": {
+            "found": true,
+            "tag": "SECTION",
+            "id": "",
+            "className": "context-bar",
+            "rect": {
+              "x": 0,
+              "y": 67,
+              "width": 1920,
+              "height": 65,
+              "right": 1920,
+              "bottom": 132
+            }
+          },
+          "render_surface": {
+            "found": true,
+            "tag": "SECTION",
+            "id": "",
+            "className": "prep-render-canvas",
+            "rect": {
+              "x": 0,
+              "y": 132,
+              "width": 1920,
+              "height": 876,
+              "right": 1920,
+              "bottom": 1008
+            }
+          },
+          "lesson_content_renderer": {
+            "found": true,
+            "tag": "SECTION",
+            "id": "",
+            "className": "nb-workspace",
+            "rect": {
+              "x": 423,
+              "y": 227,
+              "width": 1066,
+              "height": 758,
+              "right": 1490,
+              "bottom": 985
+            }
+          },
+          "right_rail": {
+            "found": true,
+            "tag": "DIV",
+            "id": "",
+            "className": "courseware-rail is-light-preview",
+            "rect": {
+              "x": 1545,
+              "y": 248,
+              "width": 330,
+              "height": 530,
+              "right": 1875,
+              "bottom": 778
+            }
+          },
+          "bottom_xiaojiao": {
+            "found": true,
+            "tag": "SECTION",
+            "id": "",
+            "className": "xiaobei-chat-entry",
+            "rect": {
+              "x": 0,
+              "y": 992,
+              "width": 1920,
+              "height": 88,
+              "right": 1920,
+              "bottom": 1080
+            }
+          }
+        },
+        "render_slots": {
+          "app_topbar": {
+            "found": true,
+            "tag": "HEADER",
+            "id": "",
+            "className": "topbar",
+            "rect": {
+              "x": 0,
+              "y": 0,
+              "width": 1920,
+              "height": 67,
+              "right": 1920,
+              "bottom": 67
+            },
+            "text": "✦\n师维\n| 教师AI工作台\n大厅\n教室\n备课室\n课堂观察\n作品馆\n知识馆\n档案室\n通知\n2\n教师账号"
+          },
+          "render_stage": {
+            "found": true,
+            "tag": "DIV",
+            "id": "canvasStage",
+            "className": "canvas-stage",
+            "rect": {
+              "x": 0,
+              "y": 195,
+              "width": 1920,
+              "height": 813,
+              "right": 1920,
+              "bottom": 1008
+            },
+            "text": "三年级美术 · 2025学年第二学期\n来源：正式课表 + 2025学年第二学期三年级美术教学工作计划\n8节\n正式课位\n1-2\n当前课例\n4项\n待确认\n0次\n写回\n学期工作\n计划\n学期规划\n排课\n班级进度与排课\n周历\n周课表\n第一单元 记录生活\n大单元\n1-1\n画中的生活\n1-2\n流淌的情感\n第二单元 多彩的世界\n大单元\n2-1\n色彩的渐变\n2-2\n渐变的节奏\n2-3\n多彩的生活\n第三单元 辽阔的海洋\n大单元\n3-1\n奇异的海洋生物\n3-"
+          },
+          "active_render_layer": {
+            "found": true,
+            "tag": "DIV",
+            "id": "renderLayer",
+            "className": "render-layer",
+            "rect": {
+              "x": 15,
+              "y": 213,
+              "width": 1874,
+              "height": 786,
+              "right": 1890,
+              "bottom": 999
+            },
+            "text": "三年级美术 · 2025学年第二学期\n来源：正式课表 + 2025学年第二学期三年级美术教学工作计划\n8节\n正式课位\n1-2\n当前课例\n4项\n待确认\n0次\n写回\n学期工作\n计划\n学期规划\n排课\n班级进度与排课\n周历\n周课表\n第一单元 记录生活\n大单元\n1-1\n画中的生活\n1-2\n流淌的情感\n第二单元 多彩的世界\n大单元\n2-1\n色彩的渐变\n2-2\n渐变的节奏\n2-3\n多彩的生活\n第三单元 辽阔的海洋\n大单元\n3-1\n奇异的海洋生物\n3-"
+          },
+          "left_unit_tree": {
+            "found": true,
+            "tag": "ASIDE",
+            "id": "",
+            "className": "nb-panel",
+            "rect": {
+              "x": 29,
+              "y": 227,
+              "width": 364,
+              "height": 758,
+              "right": 393,
+              "bottom": 985
+            },
+            "text": "三年级美术 · 2025学年第二学期\n来源：正式课表 + 2025学年第二学期三年级美术教学工作计划\n8节\n正式课位\n1-2\n当前课例\n4项\n待确认\n0次\n写回\n学期工作\n计划\n学期规划\n排课\n班级进度与排课\n周历\n周课表\n第一单元 记录生活\n大单元\n1-1\n画中的生活\n1-2\n流淌的情感\n第二单元 多彩的世界\n大单元\n2-1\n色彩的渐变\n2-2\n渐变的节奏\n2-3\n多彩的生活\n第三单元 辽阔的海洋\n大单元\n3-1\n奇异的海洋生物\n3-"
+          },
+          "lesson_body": {
+            "found": true,
+            "tag": "SECTION",
+            "id": "",
+            "className": "nb-workspace",
+            "rect": {
+              "x": 423,
+              "y": 227,
+              "width": 1066,
+              "height": 758,
+              "right": 1490,
+              "bottom": 985
+            },
+            "text": "第二单元 多彩的世界\n2-1《色彩的渐变》\n进入编辑\n更多\n待教师确认\n需补充 4 项材料\n可生成 4 类课堂材料\n确认后再同步\n查看状态\n预览中\n已知材料 5\n需补充 4 项材料\n可生成 4 类课堂材料\n确认后再同步\n依据与材料\n查看\n编辑\n一、本课依据\n进入编辑\n本课对应三年级第二单元《多彩的世界》第1课《色彩的渐变》，教材页码为第6页。\n教材呈现自然中的色彩渐变、色彩明度与纯度变化、渐变排列游戏和学生作品。\n本地旧 AI 教学资料"
+          },
+          "teaching_process": {
+            "found": true,
+            "tag": "SECTION",
+            "id": "nb-section-teaching-process",
+            "className": "nb-doc-section nb-process-section",
+            "rect": {
+              "x": 571,
+              "y": 1651,
+              "width": 640,
+              "height": 3023,
+              "right": 1211,
+              "bottom": 4673
+            },
+            "text": "六、教学过程\n重点关注课堂如何推进\n观察比较型 · 约5分钟 原模板 · 已在原模板中\n1. 看见渐变\n进入编辑\n\n引导学生观察生活和教材图中的色彩连续变化，初步建立渐变感知。\n\n师\n教师组织\n静看图片，先找颜色从哪里变到哪里\n用手指出方向，再用一句话说出来\n用“慢慢变”引出本课的渐变\n生\n学生学习\n\n能指出颜色变化方向，并用“从___到___”说一句。\n\n话\n关键话术\n\n先别急着说颜色名字，看看颜色是从哪里慢慢变到哪里的。\n\n助\n小教"
+          },
+          "right_rail": {
+            "found": true,
+            "tag": "DIV",
+            "id": "",
+            "className": "courseware-rail is-light-preview",
+            "rect": {
+              "x": 1545,
+              "y": 248,
+              "width": 330,
+              "height": 530,
+              "right": 1875,
+              "bottom": 778
+            },
+            "text": "下游影响预览\n轻预览\n课件制作\nP6 课堂联动\n待教师确认\n1. 看见渐变 · S01 / S02\n\n屏幕：静看图片，找到颜色慢慢变；从哪里到哪里，说一句\n\n材料：任务1 找一找：颜色从哪里变到哪里｜评价：看见变化\n\n小教：先让学生指出起点和终点，不急着讲术语。\n\n查看其余 4 个环节\n教师下一步\n预览动作\n继续打磨教学过程\n预览课堂材料\n准备导出预览文件\n暂不采用\n本页四个教师动作均为 仅预览演示：不保存、不导出、不自动保存、不进入正"
+          },
+          "bottom_xiaojiao": {
+            "found": true,
+            "tag": "SECTION",
+            "id": "",
+            "className": "xiaobei-chat-entry",
+            "rect": {
+              "x": 0,
+              "y": 992,
+              "width": 1920,
+              "height": 88,
+              "right": 1920,
+              "bottom": 1080
+            },
+            "text": "小\n上传资料\n语音输入\n发送"
+          }
+        },
+        "v2_components": {
+          "tool_rail_grouped": true,
+          "tool_groups": [
+            {
+              "tier": "primary",
+              "label": "常用",
+              "buttons": [
+                {
+                  "tool": "textbook",
+                  "label": "教材解析"
+                },
+                {
+                  "tool": "edit",
+                  "label": "进入编辑"
+                },
+                {
+                  "tool": "xiaojiao",
+                  "label": "小教推进"
+                }
+              ]
+            },
+            {
+              "tier": "secondary",
+              "label": "设计工具",
+              "buttons": [
+                {
+                  "tool": "unit",
+                  "label": "单元重组"
+                },
+                {
+                  "tool": "split",
+                  "label": "拆课"
+                },
+                {
+                  "tool": "weekly",
+                  "label": "周课表"
+                },
+                {
+                  "tool": "flow",
+                  "label": "课堂流程"
+                },
+                {
+                  "tool": "worksheet",
+                  "label": "学习单"
+                },
+                {
+                  "tool": "reschedule",
+                  "label": "重排工具"
+                }
+              ]
+            },
+            {
+              "tier": "more",
+              "label": "更多",
+              "buttons": [
+                {
+                  "tool": "search",
+                  "label": "知识库检索"
+                },
+                {
+                  "tool": "xiaomei",
+                  "label": "交给小美"
+                },
+                {
+                  "tool": "xiaoping",
+                  "label": "调用小评"
+                },
+                {
+                  "tool": "xiaoguan",
+                  "label": "调用小管"
+                }
+              ]
+            }
+          ],
+          "tool_group_tiers": [
+            "primary",
+            "secondary",
+            "more"
+          ],
+          "tool_button_count": 13,
+          "header_chips": [
+            "待教师确认",
+            "需补充 4 项材料",
+            "可生成 4 类课堂材料",
+            "确认后再同步"
+          ],
+          "required_copy_visible": [
+            "需补充 4 项材料",
+            "可生成 4 类课堂材料",
+            "确认后再同步"
+          ],
+          "replaced_copy_visible": [],
+          "right_rail_title": "下游影响预览",
+          "right_rail_summary_present": true,
+          "right_rail_more_present": true,
+          "right_rail_more_open": false,
+          "current_impact_count": 1,
+          "folded_impact_count": 7,
+          "legacy_rail_more_present": true,
+          "legacy_rail_more_open": false,
+          "legacy_current_impact_count": 1,
+          "legacy_folded_impact_count": 4,
+          "legacy_visible_impact_count": 1,
+          "current_lesson_markers": 1,
+          "xiaojiao_placeholder": "告诉小教：要补材料、改这一段，还是继续生成课堂联动？",
+          "xiaojiao_space_aware": true
+        },
+        "layout": {
+          "tool_rail": {
+            "x": 62,
+            "y": 141,
+            "width": 1840,
+            "height": 44,
+            "right": 1902,
+            "bottom": 185
+          },
+          "right_rail": {
+            "x": 1545,
+            "y": 248,
+            "width": 330,
+            "height": 530,
+            "right": 1875,
+            "bottom": 778
+          },
+          "bottom_xiaojiao": {
+            "x": 0,
+            "y": 992,
+            "width": 1920,
+            "height": 88,
+            "right": 1920,
+            "bottom": 1080
+          },
+          "lesson_header": {
+            "x": 417,
+            "y": 276,
+            "width": 1004,
+            "height": 63,
+            "right": 1421,
+            "bottom": 339
+          },
+          "hero_actions": {
+            "x": 1327,
+            "y": 276,
+            "width": 94,
+            "height": 34,
+            "right": 1421,
+            "bottom": 310
+          },
+          "scene": {
+            "x": 15,
+            "y": 213,
+            "width": 1874,
+            "height": 786,
+            "right": 1890,
+            "bottom": 999
+          },
+          "binder": {
+            "x": 15,
+            "y": 227,
+            "width": 1488,
+            "height": 754,
+            "right": 1504,
+            "bottom": 981
+          },
+          "left_panel": {
+            "x": 29,
+            "y": 227,
+            "width": 364,
+            "height": 758,
+            "right": 393,
+            "bottom": 985
+          },
+          "gutter": {
+            "x": 393,
+            "y": 227,
+            "width": 30,
+            "height": 758,
+            "right": 423,
+            "bottom": 985
+          },
+          "lesson_workspace": {
+            "x": 423,
+            "y": 227,
+            "width": 1066,
+            "height": 758,
+            "right": 1490,
+            "bottom": 985
+          },
+          "internal_green_remainder_px": 28,
+          "workspace_width_ratio": 0.555,
+          "right_rail_width_ratio": 0.172,
+          "tool_rail_overflows_x": false,
+          "right_rail_overflows_x": false,
+          "bottom_xiaojiao_overlaps_lesson_header": false,
+          "bottom_xiaojiao_overlaps_hero_actions": false
+        },
+        "v2a_interactions": {
+          "gutter_resizable": true,
+          "gutter_role": "separator",
+          "gutter_tabindex": "0",
+          "gutter_aria_label": "调整左侧备课本宽度",
+          "panel_opacity_rest": "0.84",
+          "panel_filter_rest": "saturate(0.88) brightness(1.04)",
+          "panel_opacity_focus": "0.98",
+          "panel_filter_focus": "saturate(1.04) brightness(1.1)",
+          "panel_width_before_key": 300,
+          "panel_width_after_key": 364,
+          "keyboard_resize_changed": true
+        },
+        "v2b_toolbar": {
+          "primary_buttons": [
+            {
+              "tool": "textbook",
+              "text": "教材解析",
+              "button_rect": {
+                "x": 108,
+                "y": 146,
+                "width": 118,
+                "height": 34,
+                "right": 226,
+                "bottom": 180
+              },
+              "label_rect": {
+                "x": 151,
+                "y": 156,
+                "width": 56,
+                "height": 14,
+                "right": 207,
+                "bottom": 170
+              },
+              "label_nowrap": true,
+              "has_svg_icon": true
+            },
+            {
+              "tool": "edit",
+              "text": "进入编辑",
+              "button_rect": {
+                "x": 231,
+                "y": 146,
+                "width": 118,
+                "height": 34,
+                "right": 349,
+                "bottom": 180
+              },
+              "label_rect": {
+                "x": 274,
+                "y": 156,
+                "width": 56,
+                "height": 14,
+                "right": 330,
+                "bottom": 170
+              },
+              "label_nowrap": true,
+              "has_svg_icon": true
+            },
+            {
+              "tool": "xiaojiao",
+              "text": "小教推进",
+              "button_rect": {
+                "x": 354,
+                "y": 146,
+                "width": 118,
+                "height": 34,
+                "right": 472,
+                "bottom": 180
+              },
+              "label_rect": {
+                "x": 397,
+                "y": 156,
+                "width": 56,
+                "height": 14,
+                "right": 453,
+                "bottom": 170
+              },
+              "label_nowrap": true,
+              "has_svg_icon": true
+            }
+          ],
+          "primary_button_count": 3,
+          "primary_all_single_line": true,
+          "primary_all_svg_icons": true,
+          "full_width_scene": true,
+          "binder_starts_left": true,
+          "rail_reaches_right": true
+        },
+        "forbidden_visible_terms": [],
+        "body_text_length": 3329,
+        "body_text_sample": "✦\n师维\n| 教师AI工作台\n大厅\n教室\n备课室\n课堂观察\n作品馆\n知识馆\n档案室\n通知\n2\n教师账号\n2025学年第二学期\n苏少版美术\n三年级\n16周\n备课室\n· 备课本\n周课表\n备课本\n班级排课\n学期规划\nAI\n常用\n教材解析\n进入编辑\n小教推进\n设计工具\n更多\n三年级美术 · 2025学年第二学期\n来源：正式课表 + 2025学年第二学期三年级美术教学工作计划\n8节\n正式课位\n1-2\n当前课例\n4项\n待确认\n0次\n写回\n学期工作\n计划\n学期规划\n排课\n班级进度与排课\n周历\n周课表\n第一单元 记录生活\n大单元\n1-1\n画中的生活\n1-2\n流淌的情感\n第二单元 多彩的世界\n大单元\n2-1\n色彩的渐变\n2-2\n渐变的节奏\n2-3\n多彩的生活\n第三单元 辽阔的海洋\n大单元\n3-1\n奇异的海洋生物\n3-2\n跳动的蓝色心脏\n3-3\n守护生命的摇篮\n第四单元 红领巾告诉我\n大单元\n4-1\n种下红色种子\n4-2\n传承红色精神\n专题 青绿中国色\n大单元\nT-1\n青绿中国色\n第五单元 足下生辉\n大单元\n5-1\n走过四季\n5-2\n魅力鞋汇\n5-3\n时空“履”行\n第六单元 装点生活\n大单元\n6-1\n纹样有特点\n6-2\n纹样的魅力\n第七单元 虎虎生威\n大单元\n7-1\n虎虎虎\n7-2\n巧手做老虎\n第八单元 成长日记\n大单元\n8-1\n蓬勃的生命\n8-2\n奔跑的少年\n8-3\n未来的我们\n迁移拓展\n大单元\nX-1\n迁移拓展\n第二单元 多彩的世界\n2-1《色彩的渐变》\n进入编辑\n更多\n待教师确认\n需补充 4 项材料\n可生成 4 类课堂材料\n确认后再同步\n查看状态\n预览中\n已知材料 5\n需补充 4 项材料\n可生成 4 类课堂材料\n确认后再同步\n依据与材料\n查看\n编辑\n一、本课依据\n进入编辑\n本课对应三年级第二单元《多彩的世界》第1课《色彩的渐变》，教材页码为第6页。\n教材呈现自然中的色彩渐变、色彩明度与纯度变化、渐变排列游戏和学生作品。\n本地旧 AI 教学资料只能作为渐变技法参考，不能作为教材标准或字段标准。\n教材依据\n已定位\n二、学情分析\n进入编辑\n三年级学生能直观看到颜色深浅、浓淡和鲜灰差异，但容易把渐变理解为把几种颜色并排涂上去。\n他们需要通过色卡排列、颜料试色或纸条排序，把颜色慢慢变化的规律变成可操作步骤。\n本版学情是备课预设，后续应接入课堂记录和教师确认修正。\n待确认\n三、教学目标\n进入编辑\n观察自然和作品中的色彩渐变，知道明度、纯度会影响渐变效果。\n能用调色、拼摆或绘画方式表现有秩序的色彩渐变。\n感受色彩渐变带来的节奏、层次和视觉美感。\n待确认\n四、教学重难点\n进入编辑\n重点：发现色彩由深到浅、由鲜到灰、由一种颜色逐步过渡到另一种颜色的变化。\n难点：让渐变有规律、有层次，不变成随意涂色或简单排色。\n待确认\n五、教学准备\n进入编辑\n教师准备教材页图、渐变色阶示例、试色纸和可视化调色步骤。\n学生准备水彩笔、油画棒或水粉材料，保留试色过程作为证据。\n待确认\n六、教学过程\n重点关注课堂如何推进\n观察比较型 · 约5分钟 原模板 · 已在原模板中\n1. 看见渐变\n进入编辑\n\n引导学生观察生活和教材图中的色彩连续变化，初步建立渐变感知。\n\n师\n教师组织\n静看图片，先找颜色从哪里变到哪里\n用手指出方向，再用一句话说出来\n用“慢慢变”引出本课的渐变\n生\n学生学习\n\n能指出颜色变化方向，并用“从___到___”说一句。\n\n话\n关键话术\n\n先别急着说颜色名字，看看颜色是从哪里慢慢变到哪里的。\n\n助\n小教提醒\n\n先让学生指出起点和终点，不急着讲术语。\n\n大屏 S01 / S02\n学习单 任务1 找一找：颜色从哪里变到哪里\n观察 看见变化\n小教上下文已挂住\n展开本环节 micro-step、大屏、支架和证据\n概念辨析型 · 约7分钟 原模板 · 已在原模板中\n2. 分清亮暗与鲜灰\n进入"
+      },
+      "pass": true
+    },
+    {
+      "id": "after_v2b_2560",
+      "label": "After: V2B R97B full-width toolbar/icon polish at 2560",
+      "source_path": "outputs/1013V_VISUAL_SYSTEM_POLISH_LINE/V2B_R97B_FULL_WIDTH_TOOLBAR_ICON_POLISH/r97b_v2b_full_width_polish_preview.html",
+      "screenshot": "screenshots/after_v2b_2560.png",
+      "viewport": {
+        "width": 2560,
+        "height": 1440,
+        "deviceScaleFactor": 1
+      },
+      "after_v2a": true,
+      "url": "http://127.0.0.1:56492/outputs/1013V_VISUAL_SYSTEM_POLISH_LINE/V2B_R97B_FULL_WIDTH_TOOLBAR_ICON_POLISH/r97b_v2b_full_width_polish_preview.html",
+      "screenshot_bytes": 1072269,
+      "screenshot_dimensions": {
+        "width": 2560,
+        "height": 1440
+      },
+      "dom_metrics": {
+        "viewport": {
+          "width": 2560,
+          "height": 1440,
+          "devicePixelRatio": 1
+        },
+        "title": "师维 · 备课室 | R104E P6 展开区密度修复",
+        "stage": "1013R_R21",
+        "current_shell": "R97B",
+        "r220b_shell_binding": "true",
+        "derived_v1_polish": true,
+        "derived_v2_polish": true,
+        "v2_derived_preview": true,
+        "derived_v2a_polish": true,
+        "v2a_derived_preview": true,
+        "derived_v2b_polish": true,
+        "v2b_derived_preview": true,
+        "has_ownership_map": true,
+        "has_resolve_shell_layer": true,
+        "has_resolve_render_slot": true,
+        "shell_layers": {
+          "app_shell": {
+            "found": true,
+            "tag": "HEADER",
+            "id": "",
+            "className": "topbar",
+            "rect": {
+              "x": 0,
+              "y": 0,
+              "width": 2560,
+              "height": 67,
+              "right": 2560,
+              "bottom": 67
+            }
+          },
+          "workspace_shell": {
+            "found": true,
+            "tag": "SECTION",
+            "id": "",
+            "className": "context-bar",
+            "rect": {
+              "x": 0,
+              "y": 67,
+              "width": 2560,
+              "height": 65,
+              "right": 2560,
+              "bottom": 132
+            }
+          },
+          "render_surface": {
+            "found": true,
+            "tag": "SECTION",
+            "id": "",
+            "className": "prep-render-canvas",
+            "rect": {
+              "x": 0,
+              "y": 132,
+              "width": 2560,
+              "height": 1236,
+              "right": 2560,
+              "bottom": 1368
+            }
+          },
+          "lesson_content_renderer": {
+            "found": true,
+            "tag": "SECTION",
+            "id": "",
+            "className": "nb-workspace",
+            "rect": {
+              "x": 522,
+              "y": 227,
+              "width": 1523,
+              "height": 1118,
+              "right": 2045,
+              "bottom": 1345
+            }
+          },
+          "right_rail": {
+            "found": true,
+            "tag": "DIV",
+            "id": "",
+            "className": "courseware-rail is-light-preview",
+            "rect": {
+              "x": 2104,
+              "y": 248,
+              "width": 405,
+              "height": 494,
+              "right": 2510,
+              "bottom": 742
+            }
+          },
+          "bottom_xiaojiao": {
+            "found": true,
+            "tag": "SECTION",
+            "id": "",
+            "className": "xiaobei-chat-entry",
+            "rect": {
+              "x": 0,
+              "y": 1352,
+              "width": 2560,
+              "height": 88,
+              "right": 2560,
+              "bottom": 1440
+            }
+          }
+        },
+        "render_slots": {
+          "app_topbar": {
+            "found": true,
+            "tag": "HEADER",
+            "id": "",
+            "className": "topbar",
+            "rect": {
+              "x": 0,
+              "y": 0,
+              "width": 2560,
+              "height": 67,
+              "right": 2560,
+              "bottom": 67
+            },
+            "text": "✦\n师维\n| 教师AI工作台\n大厅\n教室\n备课室\n课堂观察\n作品馆\n知识馆\n档案室\n通知\n2\n教师账号"
+          },
+          "render_stage": {
+            "found": true,
+            "tag": "DIV",
+            "id": "canvasStage",
+            "className": "canvas-stage",
+            "rect": {
+              "x": 0,
+              "y": 195,
+              "width": 2560,
+              "height": 1173,
+              "right": 2560,
+              "bottom": 1368
+            },
+            "text": "三年级美术 · 2025学年第二学期\n来源：正式课表 + 2025学年第二学期三年级美术教学工作计划\n8节\n正式课位\n1-2\n当前课例\n4项\n待确认\n0次\n写回\n学期工作\n计划\n学期规划\n排课\n班级进度与排课\n周历\n周课表\n第一单元 记录生活\n大单元\n1-1\n画中的生活\n1-2\n流淌的情感\n第二单元 多彩的世界\n大单元\n2-1\n色彩的渐变\n2-2\n渐变的节奏\n2-3\n多彩的生活\n第三单元 辽阔的海洋\n大单元\n3-1\n奇异的海洋生物\n3-"
+          },
+          "active_render_layer": {
+            "found": true,
+            "tag": "DIV",
+            "id": "renderLayer",
+            "className": "render-layer",
+            "rect": {
+              "x": 20,
+              "y": 213,
+              "width": 2504,
+              "height": 1146,
+              "right": 2525,
+              "bottom": 1359
+            },
+            "text": "三年级美术 · 2025学年第二学期\n来源：正式课表 + 2025学年第二学期三年级美术教学工作计划\n8节\n正式课位\n1-2\n当前课例\n4项\n待确认\n0次\n写回\n学期工作\n计划\n学期规划\n排课\n班级进度与排课\n周历\n周课表\n第一单元 记录生活\n大单元\n1-1\n画中的生活\n1-2\n流淌的情感\n第二单元 多彩的世界\n大单元\n2-1\n色彩的渐变\n2-2\n渐变的节奏\n2-3\n多彩的生活\n第三单元 辽阔的海洋\n大单元\n3-1\n奇异的海洋生物\n3-"
+          },
+          "left_unit_tree": {
+            "found": true,
+            "tag": "ASIDE",
+            "id": "",
+            "className": "nb-panel",
+            "rect": {
+              "x": 34,
+              "y": 227,
+              "width": 448,
+              "height": 1118,
+              "right": 482,
+              "bottom": 1345
+            },
+            "text": "三年级美术 · 2025学年第二学期\n来源：正式课表 + 2025学年第二学期三年级美术教学工作计划\n8节\n正式课位\n1-2\n当前课例\n4项\n待确认\n0次\n写回\n学期工作\n计划\n学期规划\n排课\n班级进度与排课\n周历\n周课表\n第一单元 记录生活\n大单元\n1-1\n画中的生活\n1-2\n流淌的情感\n第二单元 多彩的世界\n大单元\n2-1\n色彩的渐变\n2-2\n渐变的节奏\n2-3\n多彩的生活\n第三单元 辽阔的海洋\n大单元\n3-1\n奇异的海洋生物\n3-"
+          },
+          "lesson_body": {
+            "found": true,
+            "tag": "SECTION",
+            "id": "",
+            "className": "nb-workspace",
+            "rect": {
+              "x": 522,
+              "y": 227,
+              "width": 1523,
+              "height": 1118,
+              "right": 2045,
+              "bottom": 1345
+            },
+            "text": "第二单元 多彩的世界\n2-1《色彩的渐变》\n进入编辑\n更多\n待教师确认\n需补充 4 项材料\n可生成 4 类课堂材料\n确认后再同步\n查看状态\n预览中\n已知材料 5\n需补充 4 项材料\n可生成 4 类课堂材料\n确认后再同步\n依据与材料\n查看\n编辑\n一、本课依据\n进入编辑\n本课对应三年级第二单元《多彩的世界》第1课《色彩的渐变》，教材页码为第6页。\n教材呈现自然中的色彩渐变、色彩明度与纯度变化、渐变排列游戏和学生作品。\n本地旧 AI 教学资料"
+          },
+          "teaching_process": {
+            "found": true,
+            "tag": "SECTION",
+            "id": "nb-section-teaching-process",
+            "className": "nb-doc-section nb-process-section",
+            "rect": {
+              "x": 898,
+              "y": 1651,
+              "width": 640,
+              "height": 3023,
+              "right": 1539,
+              "bottom": 4673
+            },
+            "text": "六、教学过程\n重点关注课堂如何推进\n观察比较型 · 约5分钟 原模板 · 已在原模板中\n1. 看见渐变\n进入编辑\n\n引导学生观察生活和教材图中的色彩连续变化，初步建立渐变感知。\n\n师\n教师组织\n静看图片，先找颜色从哪里变到哪里\n用手指出方向，再用一句话说出来\n用“慢慢变”引出本课的渐变\n生\n学生学习\n\n能指出颜色变化方向，并用“从___到___”说一句。\n\n话\n关键话术\n\n先别急着说颜色名字，看看颜色是从哪里慢慢变到哪里的。\n\n助\n小教"
+          },
+          "right_rail": {
+            "found": true,
+            "tag": "DIV",
+            "id": "",
+            "className": "courseware-rail is-light-preview",
+            "rect": {
+              "x": 2104,
+              "y": 248,
+              "width": 405,
+              "height": 494,
+              "right": 2510,
+              "bottom": 742
+            },
+            "text": "下游影响预览\n轻预览\n课件制作\nP6 课堂联动\n待教师确认\n1. 看见渐变 · S01 / S02\n\n屏幕：静看图片，找到颜色慢慢变；从哪里到哪里，说一句\n\n材料：任务1 找一找：颜色从哪里变到哪里｜评价：看见变化\n\n小教：先让学生指出起点和终点，不急着讲术语。\n\n查看其余 4 个环节\n教师下一步\n预览动作\n继续打磨教学过程\n预览课堂材料\n准备导出预览文件\n暂不采用\n本页四个教师动作均为 仅预览演示：不保存、不导出、不自动保存、不进入正"
+          },
+          "bottom_xiaojiao": {
+            "found": true,
+            "tag": "SECTION",
+            "id": "",
+            "className": "xiaobei-chat-entry",
+            "rect": {
+              "x": 0,
+              "y": 1352,
+              "width": 2560,
+              "height": 88,
+              "right": 2560,
+              "bottom": 1440
+            },
+            "text": "小\n上传资料\n语音输入\n发送"
+          }
+        },
+        "v2_components": {
+          "tool_rail_grouped": true,
+          "tool_groups": [
+            {
+              "tier": "primary",
+              "label": "常用",
+              "buttons": [
+                {
+                  "tool": "textbook",
+                  "label": "教材解析"
+                },
+                {
+                  "tool": "edit",
+                  "label": "进入编辑"
+                },
+                {
+                  "tool": "xiaojiao",
+                  "label": "小教推进"
+                }
+              ]
+            },
+            {
+              "tier": "secondary",
+              "label": "设计工具",
+              "buttons": [
+                {
+                  "tool": "unit",
+                  "label": "单元重组"
+                },
+                {
+                  "tool": "split",
+                  "label": "拆课"
+                },
+                {
+                  "tool": "weekly",
+                  "label": "周课表"
+                },
+                {
+                  "tool": "flow",
+                  "label": "课堂流程"
+                },
+                {
+                  "tool": "worksheet",
+                  "label": "学习单"
+                },
+                {
+                  "tool": "reschedule",
+                  "label": "重排工具"
+                }
+              ]
+            },
+            {
+              "tier": "more",
+              "label": "更多",
+              "buttons": [
+                {
+                  "tool": "search",
+                  "label": "知识库检索"
+                },
+                {
+                  "tool": "xiaomei",
+                  "label": "交给小美"
+                },
+                {
+                  "tool": "xiaoping",
+                  "label": "调用小评"
+                },
+                {
+                  "tool": "xiaoguan",
+                  "label": "调用小管"
+                }
+              ]
+            }
+          ],
+          "tool_group_tiers": [
+            "primary",
+            "secondary",
+            "more"
+          ],
+          "tool_button_count": 13,
+          "header_chips": [
+            "待教师确认",
+            "需补充 4 项材料",
+            "可生成 4 类课堂材料",
+            "确认后再同步"
+          ],
+          "required_copy_visible": [
+            "需补充 4 项材料",
+            "可生成 4 类课堂材料",
+            "确认后再同步"
+          ],
+          "replaced_copy_visible": [],
+          "right_rail_title": "下游影响预览",
+          "right_rail_summary_present": true,
+          "right_rail_more_present": true,
+          "right_rail_more_open": false,
+          "current_impact_count": 1,
+          "folded_impact_count": 7,
+          "legacy_rail_more_present": true,
+          "legacy_rail_more_open": false,
+          "legacy_current_impact_count": 1,
+          "legacy_folded_impact_count": 4,
+          "legacy_visible_impact_count": 1,
+          "current_lesson_markers": 1,
+          "xiaojiao_placeholder": "告诉小教：要补材料、改这一段，还是继续生成课堂联动？",
+          "xiaojiao_space_aware": true
+        },
+        "layout": {
+          "tool_rail": {
+            "x": 62,
+            "y": 141,
+            "width": 2480,
+            "height": 44,
+            "right": 2542,
+            "bottom": 185
+          },
+          "right_rail": {
+            "x": 2104,
+            "y": 248,
+            "width": 405,
+            "height": 494,
+            "right": 2510,
+            "bottom": 742
+          },
+          "bottom_xiaojiao": {
+            "x": 0,
+            "y": 1352,
+            "width": 2560,
+            "height": 88,
+            "right": 2560,
+            "bottom": 1440
+          },
+          "lesson_header": {
+            "x": 535,
+            "y": 276,
+            "width": 1423,
+            "height": 63,
+            "right": 1958,
+            "bottom": 339
+          },
+          "hero_actions": {
+            "x": 1864,
+            "y": 276,
+            "width": 94,
+            "height": 34,
+            "right": 1958,
+            "bottom": 310
+          },
+          "scene": {
+            "x": 20,
+            "y": 213,
+            "width": 2504,
+            "height": 1146,
+            "right": 2525,
+            "bottom": 1359
+          },
+          "binder": {
+            "x": 20,
+            "y": 227,
+            "width": 2039,
+            "height": 1114,
+            "right": 2059,
+            "bottom": 1341
+          },
+          "left_panel": {
+            "x": 34,
+            "y": 227,
+            "width": 448,
+            "height": 1118,
+            "right": 482,
+            "bottom": 1345
+          },
+          "gutter": {
+            "x": 482,
+            "y": 227,
+            "width": 40,
+            "height": 1118,
+            "right": 522,
+            "bottom": 1345
+          },
+          "lesson_workspace": {
+            "x": 522,
+            "y": 227,
+            "width": 1523,
+            "height": 1118,
+            "right": 2045,
+            "bottom": 1345
+          },
+          "internal_green_remainder_px": 28,
+          "workspace_width_ratio": 0.595,
+          "right_rail_width_ratio": 0.158,
+          "tool_rail_overflows_x": false,
+          "right_rail_overflows_x": false,
+          "bottom_xiaojiao_overlaps_lesson_header": false,
+          "bottom_xiaojiao_overlaps_hero_actions": false
+        },
+        "v2a_interactions": {
+          "gutter_resizable": true,
+          "gutter_role": "separator",
+          "gutter_tabindex": "0",
+          "gutter_aria_label": "调整左侧备课本宽度",
+          "panel_opacity_rest": "0.84",
+          "panel_filter_rest": "saturate(0.88) brightness(1.04)",
+          "panel_opacity_focus": "0.98",
+          "panel_filter_focus": "saturate(1.04) brightness(1.1)",
+          "panel_width_before_key": 384,
+          "panel_width_after_key": 448,
+          "keyboard_resize_changed": true
+        },
+        "v2b_toolbar": {
+          "primary_buttons": [
+            {
+              "tool": "textbook",
+              "text": "教材解析",
+              "button_rect": {
+                "x": 108,
+                "y": 146,
+                "width": 118,
+                "height": 34,
+                "right": 226,
+                "bottom": 180
+              },
+              "label_rect": {
+                "x": 151,
+                "y": 156,
+                "width": 56,
+                "height": 14,
+                "right": 207,
+                "bottom": 170
+              },
+              "label_nowrap": true,
+              "has_svg_icon": true
+            },
+            {
+              "tool": "edit",
+              "text": "进入编辑",
+              "button_rect": {
+                "x": 231,
+                "y": 146,
+                "width": 118,
+                "height": 34,
+                "right": 349,
+                "bottom": 180
+              },
+              "label_rect": {
+                "x": 274,
+                "y": 156,
+                "width": 56,
+                "height": 14,
+                "right": 330,
+                "bottom": 170
+              },
+              "label_nowrap": true,
+              "has_svg_icon": true
+            },
+            {
+              "tool": "xiaojiao",
+              "text": "小教推进",
+              "button_rect": {
+                "x": 354,
+                "y": 146,
+                "width": 118,
+                "height": 34,
+                "right": 472,
+                "bottom": 180
+              },
+              "label_rect": {
+                "x": 397,
+                "y": 156,
+                "width": 56,
+                "height": 14,
+                "right": 453,
+                "bottom": 170
+              },
+              "label_nowrap": true,
+              "has_svg_icon": true
+            }
+          ],
+          "primary_button_count": 3,
+          "primary_all_single_line": true,
+          "primary_all_svg_icons": true,
+          "full_width_scene": true,
+          "binder_starts_left": true,
+          "rail_reaches_right": true
+        },
+        "forbidden_visible_terms": [],
+        "body_text_length": 3329,
+        "body_text_sample": "✦\n师维\n| 教师AI工作台\n大厅\n教室\n备课室\n课堂观察\n作品馆\n知识馆\n档案室\n通知\n2\n教师账号\n2025学年第二学期\n苏少版美术\n三年级\n16周\n备课室\n· 备课本\n周课表\n备课本\n班级排课\n学期规划\nAI\n常用\n教材解析\n进入编辑\n小教推进\n设计工具\n更多\n三年级美术 · 2025学年第二学期\n来源：正式课表 + 2025学年第二学期三年级美术教学工作计划\n8节\n正式课位\n1-2\n当前课例\n4项\n待确认\n0次\n写回\n学期工作\n计划\n学期规划\n排课\n班级进度与排课\n周历\n周课表\n第一单元 记录生活\n大单元\n1-1\n画中的生活\n1-2\n流淌的情感\n第二单元 多彩的世界\n大单元\n2-1\n色彩的渐变\n2-2\n渐变的节奏\n2-3\n多彩的生活\n第三单元 辽阔的海洋\n大单元\n3-1\n奇异的海洋生物\n3-2\n跳动的蓝色心脏\n3-3\n守护生命的摇篮\n第四单元 红领巾告诉我\n大单元\n4-1\n种下红色种子\n4-2\n传承红色精神\n专题 青绿中国色\n大单元\nT-1\n青绿中国色\n第五单元 足下生辉\n大单元\n5-1\n走过四季\n5-2\n魅力鞋汇\n5-3\n时空“履”行\n第六单元 装点生活\n大单元\n6-1\n纹样有特点\n6-2\n纹样的魅力\n第七单元 虎虎生威\n大单元\n7-1\n虎虎虎\n7-2\n巧手做老虎\n第八单元 成长日记\n大单元\n8-1\n蓬勃的生命\n8-2\n奔跑的少年\n8-3\n未来的我们\n迁移拓展\n大单元\nX-1\n迁移拓展\n第二单元 多彩的世界\n2-1《色彩的渐变》\n进入编辑\n更多\n待教师确认\n需补充 4 项材料\n可生成 4 类课堂材料\n确认后再同步\n查看状态\n预览中\n已知材料 5\n需补充 4 项材料\n可生成 4 类课堂材料\n确认后再同步\n依据与材料\n查看\n编辑\n一、本课依据\n进入编辑\n本课对应三年级第二单元《多彩的世界》第1课《色彩的渐变》，教材页码为第6页。\n教材呈现自然中的色彩渐变、色彩明度与纯度变化、渐变排列游戏和学生作品。\n本地旧 AI 教学资料只能作为渐变技法参考，不能作为教材标准或字段标准。\n教材依据\n已定位\n二、学情分析\n进入编辑\n三年级学生能直观看到颜色深浅、浓淡和鲜灰差异，但容易把渐变理解为把几种颜色并排涂上去。\n他们需要通过色卡排列、颜料试色或纸条排序，把颜色慢慢变化的规律变成可操作步骤。\n本版学情是备课预设，后续应接入课堂记录和教师确认修正。\n待确认\n三、教学目标\n进入编辑\n观察自然和作品中的色彩渐变，知道明度、纯度会影响渐变效果。\n能用调色、拼摆或绘画方式表现有秩序的色彩渐变。\n感受色彩渐变带来的节奏、层次和视觉美感。\n待确认\n四、教学重难点\n进入编辑\n重点：发现色彩由深到浅、由鲜到灰、由一种颜色逐步过渡到另一种颜色的变化。\n难点：让渐变有规律、有层次，不变成随意涂色或简单排色。\n待确认\n五、教学准备\n进入编辑\n教师准备教材页图、渐变色阶示例、试色纸和可视化调色步骤。\n学生准备水彩笔、油画棒或水粉材料，保留试色过程作为证据。\n待确认\n六、教学过程\n重点关注课堂如何推进\n观察比较型 · 约5分钟 原模板 · 已在原模板中\n1. 看见渐变\n进入编辑\n\n引导学生观察生活和教材图中的色彩连续变化，初步建立渐变感知。\n\n师\n教师组织\n静看图片，先找颜色从哪里变到哪里\n用手指出方向，再用一句话说出来\n用“慢慢变”引出本课的渐变\n生\n学生学习\n\n能指出颜色变化方向，并用“从___到___”说一句。\n\n话\n关键话术\n\n先别急着说颜色名字，看看颜色是从哪里慢慢变到哪里的。\n\n助\n小教提醒\n\n先让学生指出起点和终点，不急着讲术语。\n\n大屏 S01 / S02\n学习单 任务1 找一找：颜色从哪里变到哪里\n观察 看见变化\n小教上下文已挂住\n展开本环节 micro-step、大屏、支架和证据\n概念辨析型 · 约7分钟 原模板 · 已在原模板中\n2. 分清亮暗与鲜灰\n进入"
+      },
+      "pass": true
+    }
+  ],
+  "ended_at": "2026-07-08T18:34:12.035Z",
+  "pass": true
+}

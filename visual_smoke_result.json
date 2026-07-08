@@ -1,0 +1,15 @@
+{
+  "stage": "1013V_VISUAL_SYSTEM_POLISH_LINE",
+  "phase": "V2B_R97B_FULL_WIDTH_TOOLBAR_ICON_POLISH",
+  "current_visual_baseline": "R97B",
+  "visual_smoke_completed": true,
+  "case_count": 5,
+  "fail_count": 0,
+  "generated_files": [
+    "screenshots/before_v2_2560.png",
+    "screenshots/after_v2b_1366.png",
+    "screenshots/after_v2b_1600.png",
+    "screenshots/after_v2b_1920.png",
+    "screenshots/after_v2b_2560.png"
+  ]
+}
